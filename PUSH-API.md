@@ -16,6 +16,19 @@ The main plus of push notifications - unlike email newsletters, such messages ar
 The disadvantages of push notifications stem from their own merits: not all companies use this method for their intended purpose, continuous text messages with the same pop-up advertising turn into spam. If the user has too many subscriptions to notifications from different sites, at some point it starts to annoy.
 
 ### How to disable web push-notifications?
+
+1. **Chrom(ium/e)**
+
+* On your computer, open browser.
+* At the top right, click **More (ellipsis)** > **Settings**.
+* At the bottom, click **Advanced**.
+* Under **Privacy and security**, click **Site settings**.
+* Click **Notifications**. 
+* Choose to block or allow notifications:
+   * **Block all**: Turn off **Ask before sending**.
+   * **Block a site**: Next to "Block," click **Add**. Enter the site and click **Add**.
+   * **Allow a site**: Next to "Allow," click **Add**. Enter the site and click **Add**.
+
 ***
 ###### Статья на русском языке
 _Всплывающие окна, запрашивающие разрешение на отправку уведомлений, теперь можно увидеть практически на каждом сайте. Adblock тут не поможет..._
@@ -35,18 +48,14 @@ Push-уведомления активно используются новост
 
 ### Как отключить web push-уведомления?
 
-1. **Opera**
+1. **Chrom(ium/e)**
 
-* Для доступа к настройкам браузера нажмите на клавиатуре <kbd>Alt</kbd>+<kbd>P</kbd>.
-* В открывшемся окне настроек в строке поиска пишем: `уведомления`.
-* В разделе "Безопасность" выбираем пункт "Настройки сайта".
-* В следующем меню жмем "Уведомления".
-* В следующем меню нужно отключить запрос показа уведомлений. _Просто нажмите на синий ползунок левой кнопкой мыши._
-* Так же удалите уже добавленные сайты, чтобы уведомления с этих сайтов не приходили к вам на компьютер.
-
-Больше надоедливая реклама вас не побеспокоит.
-
-2. Chrom(ium/e)
-
-* Откройте меню браузера нажатием на троеточие справа от адресной строки. В меню нажмите на "Настройки".
-* Дальше делаем все также, как в "Опере". Пишем в поиске "уведомления" и выбираем нужный пункт меню.
+* Откройте браузер на компьютере.
+* В правом верхнем углу экрана нажмите на значок **Ещё (троеточие)** > **Настройки**.
+* Внизу выберите **Дополнительные**.
+* В разделе **Конфиденциальность и безопасность** нажмите **Настройки контента**.
+* Выберите **Уведомления**.
+* Укажите нужный вариант:
+   * **Чтобы заблокировать все уведомления**, отключите параметр Спрашивать разрешение перед отправкой.
+   * **Чтобы заблокировать уведомления от определенного сайта**, рядом с надписью "Блокировать" нажмите **Добавить**, введите адрес страницы и снова выберите **Добавить**.
+   * **Чтобы разрешить сайту присылать уведомления**, рядом с надписью "Разрешить" нажмите **Добавить**, введите адрес страницы и снова выберите **Добавить**.

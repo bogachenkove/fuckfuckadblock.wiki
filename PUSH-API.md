@@ -19,11 +19,22 @@ The disadvantages of push notifications stem from their own merits: not all comp
 
 1. **Chrom(ium/e)**
 
-* On your computer, open browser.
+* Open a browser on your computer..
 * At the top right, click **More (ellipsis)** > **Settings**.
 * At the bottom, click **Advanced**.
 * Under **Privacy and security**, click **Site settings**.
 * Click **Notifications**. 
+* Choose to block or allow notifications:
+   * **Block all**: Turn off **Ask before sending**.
+   * **Block a site**: Next to "Block," click **Add**. Enter the site and click **Add**.
+   * **Allow a site**: Next to "Allow," click **Add**. Enter the site and click **Add**.
+
+2. **Opera**
+
+* Open the browser on your computer.
+* To access the browser **settings** click on the keyboard <kbd>Alt</kbd>+<kbd>P</kbd> (or click on **big red O**, then in the upper left corner, in the menu that opens, select **Settings**). In the open set-up window in the search bar, write: `notifications`.
+* In **the Security section**, select **the Site Settings** item.
+* In **the Privileges section**, look for **Notifications** and open it.
 * Choose to block or allow notifications:
    * **Block all**: Turn off **Ask before sending**.
    * **Block a site**: Next to "Block," click **Add**. Enter the site and click **Add**.
@@ -56,6 +67,17 @@ Push-уведомления активно используются новост
 * В разделе **Конфиденциальность и безопасность** нажмите **Настройки контента**.
 * Выберите **Уведомления**.
 * Укажите нужный вариант:
+   * **Чтобы заблокировать все уведомления**, отключите параметр Спрашивать разрешение перед отправкой.
+   * **Чтобы заблокировать уведомления от определенного сайта**, рядом с надписью "Блокировать" нажмите **Добавить**, введите адрес страницы и снова выберите **Добавить**.
+   * **Чтобы разрешить сайту присылать уведомления**, рядом с надписью "Разрешить" нажмите **Добавить**, введите адрес страницы и снова выберите **Добавить**.
+
+2. **Opera**
+
+* Откройте браузер на компьютере.
+* Для доступа к настройкам браузера нажмите на клавиатуре <kbd>Alt</kbd>+<kbd>P</kbd> (или нажмите на **большую красную О**, далее в левом верхнем углу, в открывшемся меню выберите **Настройки**). В открывшемся окне настроек в строке поиска пишем: `уведомления`.
+* В разделе **Безопасность**, выбираем пункт **Настройки сайта**.
+* В разделе **Привилегии** ищем **Уведомления** и открываем его.
+* Выберите нужный вариант:
    * **Чтобы заблокировать все уведомления**, отключите параметр Спрашивать разрешение перед отправкой.
    * **Чтобы заблокировать уведомления от определенного сайта**, рядом с надписью "Блокировать" нажмите **Добавить**, введите адрес страницы и снова выберите **Добавить**.
    * **Чтобы разрешить сайту присылать уведомления**, рядом с надписью "Разрешить" нажмите **Добавить**, введите адрес страницы и снова выберите **Добавить**.

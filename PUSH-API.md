@@ -24,7 +24,7 @@ The disadvantages of push notifications stem from their own merits: not all comp
 * At the bottom, click **Advanced**.
 * Under **Privacy and security**, click **Site settings**.
 * Click **Notifications**. 
-* Turn off the "Ask permission before sending" option to block all notifications.
+* Turn off the **Ask permission before sending option** to block all notifications.
 * You can also delete sites you've already added in this section.
 
 2. **Opera**
@@ -33,7 +33,7 @@ The disadvantages of push notifications stem from their own merits: not all comp
 * To access the browser **settings** click on the keyboard <kbd>Alt</kbd>+<kbd>P</kbd> (or click on **big red O** in the upper left corner of your browser, then in the upper left corner, in the menu that opens, select **Settings**). In the open set-up window in the search bar, write: `notifications`.
 * In **the Security section**, select **the Site Settings** item.
 * In **the Privileges section**, look for **Notifications** and open it.
-* Turn off the "Ask permission before sending" option to block all notifications.
+* Turn off the **Ask permission before sending option** to block all notifications.
 * You can also delete sites you've already added in this section.
 
 3. **Vivaldi**
@@ -42,7 +42,7 @@ The disadvantages of push notifications stem from their own merits: not all comp
 * To access the browser settings, click on the keyboard <kbd>Alt</kbd>+<kbd>P</kbd> (or click on **the big gray-red V** in the upper left corner of your browser, then go to **Tools**> **Settings**).
 * In the menu that opens, select **Web Pages**.
 * In the section **Access Settings** we search **Notifications** and open it.
-* Turn off the "Ask permission before sending" option to block all notifications.
+* Turn off the **Ask permission before sending option** to block all notifications.
 * You can also delete sites you've already added in this section.
 
 4. **Firefox**

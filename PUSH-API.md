@@ -24,10 +24,8 @@ The disadvantages of push notifications stem from their own merits: not all comp
 * At the bottom, click **Advanced**.
 * Under **Privacy and security**, click **Site settings**.
 * Click **Notifications**. 
-* Choose to block or allow notifications:
-   * **Block all**: Turn off **Ask before sending**.
-   * **Block a site**: Next to **Block**, click **Add**. Enter the site and click **Add**.
-   * **Allow a site**: Next to **Allow**, click **Add**. Enter the site and click **Add**.
+* Turn off the "Ask permission before sending" option to block all notifications.
+* You can also delete sites you've already added in this section.
 
 2. **Opera**
 
@@ -35,10 +33,8 @@ The disadvantages of push notifications stem from their own merits: not all comp
 * To access the browser **settings** click on the keyboard <kbd>Alt</kbd>+<kbd>P</kbd> (or click on **big red O** in the upper left corner of your browser, then in the upper left corner, in the menu that opens, select **Settings**). In the open set-up window in the search bar, write: `notifications`.
 * In **the Security section**, select **the Site Settings** item.
 * In **the Privileges section**, look for **Notifications** and open it.
-* Choose to block or allow notifications:
-   * **Block all**: Turn off **Ask before sending**.
-   * **Block a site**: Next to **Block**, click **Add**. Enter the site and click **Add**.
-   * **Allow a site**: Next to **Allow**, click **Add**. Enter the site and click **Add**.
+* Turn off the "Ask permission before sending" option to block all notifications.
+* You can also delete sites you've already added in this section.
 
 3. **Vivaldi**
 
@@ -46,11 +42,23 @@ The disadvantages of push notifications stem from their own merits: not all comp
 * To access the browser settings, click on the keyboard <kbd>Alt</kbd>+<kbd>P</kbd> (or click on **the big gray-red V** in the upper left corner of your browser, then go to **Tools**> **Settings**).
 * In the menu that opens, select **Web Pages**.
 * In the section **Access Settings** we search **Notifications** and open it.
-* Choose an option:
-   * **To block all notifications**, select **Block** opposite the setting **Notifications**.
-   * **To display notifications for each site**, select **Ask** opposite the setting **Notifications**.
-   * **To allow the site to send notifications**, next to **Allow** opposite settings **Notifications**.
+* Turn off the "Ask permission before sending" option to block all notifications.
+* You can also delete sites you've already added in this section.
 
+4. **Firefox**
+
+* Open the browser on your computer.
+* Click on the menu button (three horizontal lines, in the top right corner of your browser) and select **the Settings**.
+* Select the **Privacy and Security** panel and scroll to the **Permissions** section.
+* Find **Notifications**. In this section, you can view the list of sites that are allowed to send notifications in the browser, delete some entries, or block new requests for sending notifications for all sites (except sites from the list).
+* Select a website.
+* Click **Delete Website**.
+
+If you want to completely disable push notifications, click on **Block new requests to send you notifications** or open the Firefox subtle settings page — `about:config`.
+Find and change the value of the following parameters to `false`:
+
+`dom.push.enabled`<br>
+`dom.webnotifications.enabled`
 ***
 ###### Статья на русском языке
 _Всплывающие окна, запрашивающие разрешение на отправку уведомлений, теперь можно увидеть практически на каждом сайте. Adblock тут не поможет..._
@@ -77,10 +85,8 @@ Push-уведомления активно используются новост
 * Внизу выберите **Дополнительные**.
 * В разделе **Конфиденциальность и безопасность** нажмите **Настройки контента**.
 * Выберите **Уведомления**.
-* Укажите нужный вариант:
-   * **Чтобы заблокировать все уведомления**, отключите параметр Спрашивать разрешение перед отправкой.
-   * **Чтобы заблокировать уведомления от определенного сайта**, рядом с надписью **Блокировать** нажмите **Добавить**, введите адрес страницы и снова выберите **Добавить**.
-   * **Чтобы разрешить сайту присылать уведомления**, рядом с надписью **Разрешить** нажмите **Добавить**, введите адрес страницы и снова выберите **Добавить**.
+* Отключите параметр **Спрашивать разрешение перед отправкой**, чтобы заблокировать все уведомления.
+* Так же в этом разделе можно удалить уже добавленные сайты.
 
 2. **Opera**
 
@@ -88,10 +94,8 @@ Push-уведомления активно используются новост
 * Для доступа к настройкам браузера нажмите на клавиатуре <kbd>Alt</kbd>+<kbd>P</kbd> (или нажмите на **большую красную О** в левом верхнем углу вашего браузера, далее в левом верхнем углу, в открывшемся меню выберите **Настройки**). В открывшемся окне настроек в строке поиска пишем: `уведомления`.
 * В разделе **Безопасность**, выбираем пункт **Настройки сайта**.
 * В разделе **Привилегии** ищем **Уведомления** и открываем его.
-* Выберите нужный вариант:
-   * **Чтобы заблокировать все уведомления**, отключите параметр Спрашивать разрешение перед отправкой.
-   * **Чтобы заблокировать уведомления от определенного сайта**, рядом с надписью **Блокировать** нажмите **Добавить**, введите адрес страницы и снова выберите **Добавить**.
-   * **Чтобы разрешить сайту присылать уведомления**, рядом с надписью **Разрешить** нажмите **Добавить**, введите адрес страницы и снова выберите **Добавить**.
+* Отключите параметр **Спрашивать разрешение перед отправкой**, чтобы заблокировать все уведомления.
+* Так же в этом разделе можно удалить уже добавленные сайты.
 
 3. **Vivaldi**
 
@@ -99,7 +103,20 @@ Push-уведомления активно используются новост
 * Для доступа к настройкам браузера нажмите на клавиатуре <kbd>Alt</kbd>+<kbd>P</kbd> (или нажмите на **большую серо-красную V** в левом верхнем углу вашего браузера, далее перейдите в **Инструменты** > **Настройки**).
 * В открывшемся меню выберите пункт **Веб-страницы**.
 * В разделе **Настройки доступа** ищем **Уведомления** и открываем его.
-* Выберите нужный вариант:
-   * **Чтобы заблокировать все уведомления**, выберите **Блокировать** напротив настройки **Уведомления**.
-   * **Чтобы выводить уведомления для каждого сайта**, выберите **Спрашивать** напротив настройки **Уведомления**.
-   * **Чтобы разрешить сайту присылать уведомления**, рядом с надписью **Разрешить** напротив настройки **Уведомления**.
+* Выберите **Блокировать** напротив настройки **Уведомления**, чтобы заблокировать все уведомления.
+* Так же в этом разделе можно удалить уже добавленные сайты.
+
+4. **Firefox**
+
+* Откройте браузер на компьютере.
+* Щелкните по кнопке меню (три горизонтальные линии, в правом верхнем углу вашего браузера) и выберите **Настройки**.
+* Выберите панель **Приватность и Защита** и прокрутите страницу до раздела **Разрешения**.
+* Найдите **Уведомления**. В этом разделе можно просмотреть список сайтов, которым разрешено отправлять уведомления в браузере, удалить некоторые записи, либо заблокировать новые запросы на отправку уведомлений для всех сайтов (кроме сайтов из списка).
+* Выберите веб-сайт.
+* Щёлкните **Удалить веб-сайт**.
+
+Если нужно полностью отключить push-уведомления нажмите на "Блокировать новые запросы на отправку вам уведомлений" или откройте страницу тонких настроек Firefox — `about:config`.
+Найдите и измените значение следующие параметров на `false`:
+
+`dom.push.enabled`<br>
+`dom.webnotifications.enabled`

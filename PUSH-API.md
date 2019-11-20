@@ -42,8 +42,7 @@ The disadvantages of push notifications stem from their own merits: not all comp
 * To access the browser settings, click on the keyboard <kbd>Alt</kbd>+<kbd>P</kbd> (or click on **the big gray-red V** in the upper left corner of your browser, then go to **Tools**> **Settings**).
 * In the menu that opens, select **Web Pages**.
 * In the section **Access Settings** we search **Notifications** and open it.
-* Turn off the **Ask permission before sending option** to block all notifications.
-* You can also delete sites you've already added in this section.
+* Select the **Block** notifications option.
 
 4. **Firefox**
 
@@ -103,8 +102,7 @@ Push-уведомления активно используются новост
 * Для доступа к настройкам браузера нажмите на клавиатуре <kbd>Alt</kbd>+<kbd>P</kbd> (или нажмите на **большую серо-красную V** в левом верхнем углу вашего браузера, далее перейдите в **Инструменты** > **Настройки**).
 * В открывшемся меню выберите пункт **Веб-страницы**.
 * В разделе **Настройки доступа** ищем **Уведомления** и открываем его.
-* Выберите **Блокировать** напротив настройки **Уведомления**, чтобы заблокировать все уведомления.
-* Так же в этом разделе можно удалить уже добавленные сайты.
+* Выберите параметр **Блокировать** уведомления
 
 4. **Firefox**
 

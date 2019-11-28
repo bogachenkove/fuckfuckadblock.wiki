@@ -5,6 +5,13 @@ I have no prejudices, I will support all users as far as possible, but please, w
 ###### By this concept, I mean sites that are constantly updated, and since I'm too lazy, I don't want to update constantly updated sites. Below I will give the sites that I will never add to my list.
 1. `https://wp.pl/`
 2. `https://washingtonpost.com/`
+3. `https://rp5.ua/`
+4. `https://rp5.by/`
+5. `https://rp5.co.uk/`
+6. `https://rp5.kz/`
+7. `https://rp5.lv/`
+8. `https://rp5.md/`
+9. `https://rp5.ru/`
 ### To avoid problems with the Fuck Fuckadblock
 1. Unsubscribe from the Fuck Fuckadblock
 2. Find the best solution to your antiblock/pop-ups problems on `https://adblockplus.org/en/subscriptions/` or `https://filterlists.com/` for example.
@@ -16,6 +23,13 @@ I have no prejudices, I will support all users as far as possible, but please, w
 ###### Под этой концепцией я подразумеваю сайты, которые постоянно обновляются, и, поскольку я слишком ленив, я не хочу обновлять постоянно обновляемые сайты. Ниже я приведу сайты, которые я никогда не добавлю в свой список.
 1. `https://wp.pl/`
 2. `https://washingtonpost.com/`
+3. `https://rp5.ua/`
+4. `https://rp5.by/`
+5. `https://rp5.co.uk/`
+6. `https://rp5.kz/`
+7. `https://rp5.lv/`
+8. `https://rp5.md/`
+9. `https://rp5.ru/`
 ### Чтобы избежать проблем с Fuck Fuckadblock
 1. Отпишитесь от Fuck Fuckadblock.
 2. Найдите лучшее решение ваших проблем с антиадблоком/всплывающими окнами на `https://adblockplus.org/ru/subscriptions/` или `https://filterlists.com/`, например. 

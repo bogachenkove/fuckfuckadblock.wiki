@@ -13,6 +13,8 @@ I have no prejudices, I will support all users as far as possible, but please, w
 8. `https://rp5.md/`
 9. `https://rp5.ru/`
 10. `https://shinden.pl/`
+11. `https://smotret-anime.online/`
+12. `https://www.t66y.com/`
 ### To avoid problems with the Fuck Fuckadblock
 1. Unsubscribe from the Fuck Fuckadblock
 2. Find the best solution to your antiblock/pop-ups problems on `https://adblockplus.org/en/subscriptions/` or `https://filterlists.com/` for example.
@@ -32,6 +34,8 @@ I have no prejudices, I will support all users as far as possible, but please, w
 8. `https://rp5.md/`
 9. `https://rp5.ru/`
 10. `https://shinden.pl/`
+11. `https://smotret-anime.online/`
+12. `https://t66y.com/`
 ### Чтобы избежать проблем с Fuck Fuckadblock
 1. Отпишитесь от Fuck Fuckadblock.
 2. Найдите лучшее решение ваших проблем с антиадблоком/всплывающими окнами на `https://adblockplus.org/ru/subscriptions/` или `https://filterlists.com/`, например. 

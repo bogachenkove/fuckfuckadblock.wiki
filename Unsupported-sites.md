@@ -16,7 +16,7 @@
 * `https://nyafilmer.lol/`
 * `https://nyafilmer.ga/`
 * `https://nyafilmer.to/`
-* `https://nyafilmer.bz/
+* `https://nyafilmer.bz/`
 ***
 ### Черный список сайтов
 ###### Под этой концепцией я подразумеваю сайты, которые постоянно обновляются, и, поскольку я слишком ленив, я не хочу обновлять постоянно обновляемые сайты. Ниже я приведу сайты, которые я никогда не добавлю в свой список.
@@ -36,4 +36,4 @@
 * `https://nyafilmer.lol/`
 * `https://nyafilmer.ga/`
 * `https://nyafilmer.to/`
-* `https://nyafilmer.bz/
+* `https://nyafilmer.bz/`

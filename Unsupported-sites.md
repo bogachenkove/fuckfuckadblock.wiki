@@ -17,6 +17,28 @@
 * `https://nyafilmer.ga/`
 * `https://nyafilmer.to/`
 * `https://nyafilmer.bz/`
+* `https://egybest.cheap`
+* `https://egybest.ltd`
+* `https://egybest.ninja`
+* `https://egybest.rocks`
+* `https://egybest.name`
+* `https://egybest.bid`
+* `https://egybest.club`
+* `https://egybest.co`
+* `https://egybest.cz`
+* `https://egybest.xyz`
+* `https://egybest.biz`
+* `https://egybest.me`
+* `https://egybest.org`
+* `https://egybest.online`
+* `https://egybest.club`
+* `https://egybest.pw`
+* `https://egybest.com`
+* `https://egybest.site`
+* `https://egy.best`
+* `https://vidstream.kim`
+* `https://vidstream.to`
+* `https://vidstream.online`
 ***
 ### Черный список сайтов
 ###### Под этой концепцией я подразумеваю сайты, которые постоянно обновляются, и, поскольку я слишком ленив, я не хочу обновлять постоянно обновляемые сайты. Ниже я приведу сайты, которые я никогда не добавлю в свой список.
@@ -37,3 +59,25 @@
 * `https://nyafilmer.ga/`
 * `https://nyafilmer.to/`
 * `https://nyafilmer.bz/`
+* `https://egybest.cheap`
+* `https://egybest.ltd`
+* `https://egybest.ninja`
+* `https://egybest.rocks`
+* `https://egybest.name`
+* `https://egybest.bid`
+* `https://egybest.club`
+* `https://egybest.co`
+* `https://egybest.cz`
+* `https://egybest.xyz`
+* `https://egybest.biz`
+* `https://egybest.me`
+* `https://egybest.org`
+* `https://egybest.online`
+* `https://egybest.club`
+* `https://egybest.pw`
+* `https://egybest.com`
+* `https://egybest.site`
+* `https://egy.best`
+* `https://vidstream.kim`
+* `https://vidstream.to`
+* `https://vidstream.online`

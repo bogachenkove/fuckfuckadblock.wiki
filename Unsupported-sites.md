@@ -1,49 +1,9 @@
 ### Blacklisted sites
 ###### By this concept, I mean sites that are constantly updated, and since I'm too lazy, I don't want to update constantly updated sites. Below I will give the sites that I will never add to my list.
-* `wp.pl`
-* `washingtonpost.com`
-* `rp5.ua`
-* `rp5.by`
-* `rp5.co.uk`
-* `rp5.kz`
-* `rp5.lv`
-* `rp5.md`
-* `rp5.ru`
-* `shinden.pl`
-* `smotret-anime.online`
-* `t66y.com`
-* `nyafilmer.com`
-* `nyafilmer.lol`
-* `nyafilmer.ga`
-* `nyafilmer.to`
-* `nyafilmer.bz`
-* `egybest.cheap`
-* `egybest.ltd`
-* `egybest.ninja`
-* `egybest.rocks`
-* `egybest.name`
-* `egybest.bid`
-* `egybest.club`
-* `egybest.co`
-* `egybest.cz`
-* `egybest.xyz`
-* `egybest.biz`
-* `egybest.me`
-* `egybest.org`
-* `egybest.online`
-* `egybest.club`
-* `egybest.pw`
-* `egybest.com`
-* `egybest.site`
-* `egy.best`
-* `vidstream.kim`
-* `vidstream.to`
-* `vidstream.online`
-* `bild.de`
-* `aternos.org`
 ***
 ### Черный список сайтов
 ###### Под этой концепцией я подразумеваю сайты, которые постоянно обновляются, и, поскольку я слишком ленив, я не хочу обновлять постоянно обновляемые сайты. Ниже я приведу сайты, которые я никогда не добавлю в свой список.
+***
 * `wp.pl`
 * `washingtonpost.com`
 * `rp5.ua`

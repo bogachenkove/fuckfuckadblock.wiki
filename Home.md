@@ -1,1 +1,1 @@
-Welcome to the fuckfuckadblock wiki!
+Welcome to the Fuck Fuckadblock Wiki!

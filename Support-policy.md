@@ -11,7 +11,7 @@ I have no prejudices, I will support all users as far as possible, but please, w
    * Disable all extensions except your ad blocker.
    * Check if your JavaScript is enabled, [test it](http://activatejavascript.org/).
    * Include only those filter lists that you really need, too much can make your browser unresponsive, disable or delete your personal filters.
-   * Try this sheet with a different browser.
+   * Try this list in a different browser.
 ### Unsupported sites
 _Read a detailed article on [unsupported sites](https://github.com/bogachenko/fuckfuckadblock/wiki/Unsupported-sites/)._
 ### To avoid problems with the Fuck Fuckadblock
@@ -31,7 +31,7 @@ _Read a detailed article on [unsupported sites](https://github.com/bogachenko/fu
    * Отключите все расширения, кроме вашего блокировщика рекламы.
    * Проверьте, включен ли ваш JavaScript, [протестируйте это](http://activatejavascript.org/).
    * Включите только те списки фильтров, которые вам действительно нужны, слишком много может сделать ваш браузер безответным, отключите или удалите ваши персональные фильтры.
-   * Попробуйте этот лист с другим браузером.
+   * Попробуйте этот список в другим браузером.
 ### Неподдерживаемые сайты
 _Прочтите подробную статью об [неподдерживаемых сайтах](https://github.com/bogachenko/fuckfuckadblock/wiki/Unsupported-sites/)._
 ### Чтобы избежать проблем с Fuck Fuckadblock

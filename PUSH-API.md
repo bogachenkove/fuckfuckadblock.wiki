@@ -1,5 +1,5 @@
 ###### Article in english language
-_Pop-ups asking for permission to send notifications can now be seen on almost every site. Adblock will not help here..._
+_You **cannot** block push APIs with Adblock. To remove them, you need to dig through the settings of your browsers._
 
 ### What are web push notifications?
 Push-notifications are pop-up messages that contain short text, a picture, and a link to the sender's website. 
@@ -60,7 +60,7 @@ Find and change the value of the following parameters to `false`:
 `dom.webnotifications.enabled`
 ***
 ###### Статья на русском языке
-_Всплывающие окна, запрашивающие разрешение на отправку уведомлений, теперь можно увидеть практически на каждом сайте. Adblock тут не поможет..._
+_Вы **не можете** заблокировать PUSH API с помощью Adblock. Для удаления их, вам нужно покопаться в настройках ваших браузеров._
 
 ### Что такое web push уведомления?
 Push-уведомления это всплывающие сообщения, которые содержат краткий текст, картинку и ссылку на сайт отправителя. Изначально они использовались только в мобильных приложениях, но в последние годы популярной стала технология браузерных push-уведомлений, или web push.

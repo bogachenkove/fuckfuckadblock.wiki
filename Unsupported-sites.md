@@ -1,10 +1,11 @@
 ### Blacklisted sites
-###### By this concept, I mean sites that are constantly updated, and since I'm too lazy, I don't want to update constantly updated sites. Below I will give the sites that I will never add to my list.
+###### By this concept, I mean sites that are constantly updated, and because I am too lazy (or too stupid, who can't figure out how to fix a particular site), some sites will not be added. Below I will give the sites that I will never add to my list.
 ***
 ### Черный список сайтов
-###### Под этой концепцией я подразумеваю сайты, которые постоянно обновляются, и, поскольку я слишком ленив, я не хочу обновлять постоянно обновляемые сайты. Ниже я приведу сайты, которые я никогда не добавлю в свой список.
+###### Под этой концепцией я подразумеваю сайты, которые постоянно обновляются, и, поскольку я слишком ленив (или слишком тупой, который не может понять, как починить тот или иной сайт), то некоторые сайты добавлены не будут. Ниже я приведу сайты, которые я никогда не добавлю в свой список.
 ***
 * `wp.pl`
+* `autokult.pl`
 * `washingtonpost.com`
 * `rp5.ua`
 * `rp5.by`

@@ -22,7 +22,7 @@ _Read a detailed article on [unsupported sites](https://github.com/bogachenko/fu
 
 **To avoid problems with Fuck Fuckadblock**
 1. Unsubscribe from the Fuck Fuckadblock.
-2. Find the best solution to your problems with anti-adblock/pop-up windows on `https://adblockplus.org/ru/subscriptions/`, `https://github.com/`, `https://gitlab.com/` or `https://filterlists.com/`, for example.
+2. Find the best solution to your problems with anti-adblock/pop-up windows on `https://adblockplus.org/en/subscriptions/`, `https://github.com/`, `https://gitlab.com/` or `https://filterlists.com/`, for example.
 ***
 ###### Статья на русском языке
 ### Общее правило

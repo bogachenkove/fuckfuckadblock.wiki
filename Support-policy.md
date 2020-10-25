@@ -16,13 +16,20 @@ I have no prejudices, I will support all users as far as possible, but please, w
 _Read a detailed article on [unsupported sites](https://github.com/bogachenko/fuckfuckadblock/wiki/Unsupported-sites/)._
 ### Known issues
 
-* Breaks social and media block lists, for example Fanboy's Social Blocking List, AdGuard Social Media filter.
-* Breaks GDPR window blocking lists and banner cookies, for example I don't care about cookies, EasyList Cookie List.
-* Leaves blank spaces from blocked advertising, for example EasyList.
+* Breaks social and media block lists, for example `Fanboy's Social Blocking List`, `AdGuard Social Media filter`.
+* Breaks GDPR window blocking lists and cookie-banners, for example `I don't care about cookies`, `EasyList Cookie List`.
+* Leaves blank spaces from blocked advertising.
+* Leaves unblockable ads.
 
 **To avoid problems with Fuck Fuckadblock**
 1. Unsubscribe from the Fuck Fuckadblock.
 2. Find the best solution to your problems with anti-adblock/pop-up windows on `https://adblockplus.org/en/subscriptions/`, `https://github.com/`, `https://gitlab.com/` or `https://filterlists.com/`, for example.
+
+or
+
+1. Open the request log and manually block a domain with ads, most often from Google, for a specific domain.
+2. Use the eyedropper to block empty space from ads, cookie-banners, GDPR windows and social media networks.
+
 ***
 ###### Статья на русском языке
 ### Общее правило
@@ -42,10 +49,16 @@ _Read a detailed article on [unsupported sites](https://github.com/bogachenko/fu
 _Прочтите подробную статью об [неподдерживаемых сайтах](https://github.com/bogachenko/fuckfuckadblock/wiki/Unsupported-sites/)._
 ### Известные проблемы
 
-* Ломает списки блокировки социальных и медиа сетей, например Fanboy's Social Blocking List, AdGuard Social Media filter.
-* Ломает списки блокировки GDPR окон и куки баннеров, например I don't care about cookies, EasyList Cookie List.
-* Оставляет пустые места от заблокированной рекламы, например EasyList.
+* Ломает списки блокировки социальных и медиа сетей, например `Fanboy's Social Blocking List`, `AdGuard Social Media filter`.
+* Ломает списки блокировки GDPR окон и cookie-баннеров, например `I don't care about cookies`, `EasyList Cookie List`.
+* Оставляет пустые места от заблокированной рекламы.
+* Оставляет не заблокированную рекламу.
 
 **Чтобы избежать проблем с Fuck Fuckadblock**
 1. Отпишитесь от Fuck Fuckadblock.
 2. Найдите лучшее решение ваших проблем с антиадблоком/всплывающими окнами на `https://adblockplus.org/ru/subscriptions/`, `https://github.com/`, `https://gitlab.com/` или `https://filterlists.com/`, например.
+
+или
+
+1. Откройте журнал запросов и вручную заблокируйте домен с рекламой, чаще всего от Google, для определенного домена.
+2. Используйте пипетку, чтобы блокировать пустое пространство от рекламы, cookie-баннеров, окон GDPR и социальных сетей.

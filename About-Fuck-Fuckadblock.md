@@ -1,6 +1,6 @@
 ###### Article in english language
 
-### About Fuck Fuckadblock
+## About Fuck Fuckadblock
 
 Filters for blocking pop-ups and anti-adblock bypass.
 
@@ -11,7 +11,7 @@ These filters are constantly updated. The purpose of this repository is to allow
 ***
 ###### Статья на русском языке
 
-### О Fuck Fuckadblock
+## О Fuck Fuckadblock
 
 Фильтры для блокировки всплывающих окон и обход антиадблока.
 

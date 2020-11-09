@@ -1,4 +1,7 @@
 ###### Article in english language
+
+## Push-notifications
+
 _You **cannot** block push APIs with Adblock. To remove them, you need to dig through the settings of your browsers._
 
 ### What are web push notifications?
@@ -20,6 +23,9 @@ The disadvantages of push notifications stem from their own merits: not all comp
 This is done differently in each browser, [find a solution on the internet](https://www.google.ru/search?q=disable%20push%20api).
 ***
 ###### Статья на русском языке
+
+## Push-уведомления
+
 _Вы **не можете** заблокировать PUSH API с помощью Adblock. Для удаления их, вам нужно покопаться в настройках ваших браузеров._
 
 ### Что такое web push уведомления?

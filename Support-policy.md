@@ -1,5 +1,7 @@
 ###### Article in english language
 
+## Support policy
+
 ### General rule
 I have no prejudices, I will support all users as far as possible, but please, when making a report, adhere to the language standard, only Russian or English. I speak only these languages and I do not want to resort to an online translator to answer you. Please respect others.
 ### Before posting
@@ -44,6 +46,8 @@ In view of the castrated operating systems created by Apple, as well as the perm
 _Suffer - if you bought an Apple product._
 ***
 ###### Статья на русском языке
+
+## Политика поддержки
 
 ### Общее правило
 У меня нет предубеждений, я буду поддерживать всех пользователей, насколько это возможно, но, пожалуйста, при составлении отчета придерживайтесь стандарта языка, только русский или английский. Я говорю только на этих языках, и я не хочу прибегать к онлайн-переводчику, чтобы ответить вам. Пожалуйста, уважайте других.

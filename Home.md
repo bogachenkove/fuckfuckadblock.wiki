@@ -1,4 +1,6 @@
-# Welcome to the Fuck Fuckadblock Wiki!
+###### Article in english language
+
+## Welcome to the Fuck Fuckadblock wikipedia!
 
 Here we document additional details about the project, such as:
 
@@ -9,6 +11,9 @@ Here we document additional details about the project, such as:
 
 [Fuck Fuckadblock](https://bogachenko.github.io/fuckfuckadblock/) this is the main site of the project.
 ***
+###### Статья на русском языке
+
+## Добро пожаловать в википедию Fuck Fuckadblock!
 
 Здесь мы документируем дополнительные сведения о проекте, такие как:
 

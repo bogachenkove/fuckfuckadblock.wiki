@@ -1,7 +1,13 @@
-### Blacklisted sites
+###### Article in english language
+
+## Blacklisted sites
+
 ###### By this concept, I mean sites that are constantly updated, and because I am too lazy (or too stupid, who can't figure out how to fix a particular site), some sites will not be added. Below I will give the sites that I will never add to my list.
 ***
-### Черный список сайтов
+###### Статья на русском языке
+
+## Черный список сайтов
+
 ###### Под этой концепцией я подразумеваю сайты, которые постоянно обновляются, и, поскольку я слишком ленив (или слишком тупой, который не может понять, как починить тот или иной сайт), то некоторые сайты добавлены не будут. Ниже я приведу сайты, которые я никогда не добавлю в свой список.
 ***
 * `wp.pl`

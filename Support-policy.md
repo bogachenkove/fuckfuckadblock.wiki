@@ -36,6 +36,12 @@ or
 **Adblock и Adblock Plus**
 
 These extensions have functional limitations. Most of the scriptlets that I use in this sheet are not provided for in the extensions in question, they will only appear there when the authors of these extensions write them, and until then, the Fuck Fuckadblock list is not supported for Adblock and Adblock Plus.
+
+**IOS и macOS**
+
+In view of the castrated operating systems created by Apple, as well as the permanent API fixes that will be needed to block this or that on the page (Apple is fighting ad blocking), full performance is not guaranteed. In addition, as far as I know, the castrated API works ONLY in the Safari browser, in other browsers the work is not guaranteed in principle, from the word GENERAL.
+
+_Suffer - if you bought an Apple product._
 ***
 ###### Статья на русском языке
 
@@ -75,3 +81,9 @@ _Прочтите подробную статью об [неподдержива
 **Adblock и Adblock Plus**
 
 Эти расширения имеет функциональные ограничения. Большинство скриптлетов которые я использую в этом листе, не предусмотренны в расширениях о которых идет речь, они появятся там, только тогда когда авторы этих расширений их напишут, а до тех пох список Fuck Fuckadblock не поддерживается для Adblock и Adblock Plus.
+
+**IOS и macOS**
+
+Ввиду кастрированных операционных систем, созданных Apple, а также постоянных исправлений API, которые понадобятся для блокировки того или иного на странице (Apple борется с блокировкой рекламы), полная функциональность не гарантируется. Кроме того, насколько я знаю, кастрированный API работает только в браузере Safari, в других браузерах работа не гарантируется в принципе, от слова вообще.
+
+_Страдайте - если вы купили продукты Apple._

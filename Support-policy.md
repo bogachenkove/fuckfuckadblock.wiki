@@ -24,6 +24,9 @@ Next, about popups, all of them are solvable, except for annoying notifications/
    * Try this list in a different browser.
 
 ### Unsupported sites
+
+Some sites I can't add.
+
 _Read a detailed article on [unsupported sites](https://github.com/bogachenko/fuckfuckadblock/wiki/Unsupported-sites/)._
 
 ### Known issues
@@ -38,7 +41,7 @@ _Read a detailed article on [unsupported sites](https://github.com/bogachenko/fu
 
 or
 
-1. Open the request log and manually block a domain with ads, most often from Google, for a specific domain.
+1. Open the request logger and manually block a domain with ads, most often from Google, for a specific domain.
 2. Use the eyedropper to block empty space from ads, cookie-banners, GDPR windows and social media networks.
 
 ### Unsupported/semi-supported
@@ -80,6 +83,9 @@ It is not recommended to use Virtual Private Network (VPN) programs with AdGuard
    * Попробуйте этот список в другим браузером.
 
 ### Неподдерживаемые сайты
+
+Некоторые сайты я не могу добавить.
+
 _Прочтите подробную статью об [неподдерживаемых сайтах](https://github.com/bogachenko/fuckfuckadblock/wiki/Unsupported-sites/)._
 
 ### Известные проблемы

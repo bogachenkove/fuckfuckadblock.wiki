@@ -6,15 +6,19 @@
 I have no prejudices, I will support all users as far as possible, but please, when making a report, adhere to the language standard, only Russian or English. I speak only these languages and I do not want to resort to an online translator to answer you. Please respect others.
 
 ### Before posting
+
+##### Below are some tips that will help you when making a report or avoid it.
+
+If the page is missing something that was previously there, make sure that the problem occurred because of the Fuck Fuckadblock filter before creating the report. You should understand that the phrase "Disable an adblocker/antivirus/firewall and refresh the page" should be perceived by you as "take off your pants and stand in the doggie position", **never disable them**, at least on the main computer. It is better to use a virtual machine for testing, if this is not possible, then disable **only** the Fuck Fuckadblock subscription, while leaving the other subscriptions, and if the problem is really there, [run to make a report](https://github.com/bogachenko/fuckfuckadblock/issues/new?template=en-US.md). If the problem is not in the Fuck Fuckadblock, but in some other subscription, then please disable your filters in order. Disabled one filter, checked, the problem is not in it? Turned it on, and moved on to another one, and so on. If you find a problem, write about it to its developers, not me.
+
 * [Look](https://github.com/bogachenko/fuckfuckadblock/issues) maybe your issue is already solved.
 * Other help:
-   * Check if you only have one ad blocker enabled.
+   * Check if you only have one adblocker enabled.
    * Check if you are subscribed to the Fuck Fuckadblock.
    * Check if the Fuck Fuckadblock list is enabled.
    * Try updating or re-subscribing to the Fuck Fuckadblock list.
-   * [Disable all extensions](https://github.com/bogachenko/fuckfuckadblock/wiki/Problematic-extensions) except your ad blocker.
+   * [Disable all extensions](https://github.com/bogachenko/fuckfuckadblock/wiki/Problematic-extensions) except your an adblocker.
    * Check if your JavaScript is enabled, [test it](http://activatejavascript.org/).
-   * Include only those filter lists that you really need, too much can make your browser unresponsive, disable or delete your personal filters.
    * Try this list in a different browser.
 
 ### Unsupported sites
@@ -42,9 +46,11 @@ These extensions have functional limitations. Most of the scriptlets that I use 
 
 **IOS и macOS**
 
-In view of the castrated operating systems created by Apple, as well as the permanent API fixes that will be needed to block this or that on the page (Apple is fighting ad blocking), full performance is not guaranteed. In addition, as far as I know, the castrated API works ONLY in the Safari browser, in other browsers the work is not guaranteed in principle, from the word GENERAL.
+In view of the castrated operating systems created by Apple, as well as the permanent API fixes that will be needed to block this or that on the page (Apple is fighting ad blocking), full performance is not guaranteed.
 
-_Suffer - if you bought an Apple product._
+**AdGuard for Windows**
+
+It is not recommended to use Virtual Private Network (VPN) programs with AdGuard for Windows. Using such a bundle is usually not a good idea, because the requests are encrypted, which means that the content is not filtered, which makes my list and the lists of other people (eg Easylist) useless. If you still want to use such a bundle, then [install AdGuard AdBlocker](https://adguard.com/en/adguard-browser-extension/overview.html) (in normal mode without VPN, I recommend that you pause AdGuard AdBlocker to avoid conflicts with AdGuard for Windows, but when you plan to use a VPN, turn on AdGuard AdBlocker).
 ***
 ###### Статья на русском языке
 
@@ -54,6 +60,11 @@ _Suffer - if you bought an Apple product._
 У меня нет предубеждений, я буду поддерживать всех пользователей, насколько это возможно, но, пожалуйста, при составлении отчета придерживайтесь стандарта языка, только русский или английский. Я говорю только на этих языках, и я не хочу прибегать к онлайн-переводчику, чтобы ответить вам. Пожалуйста, уважайте других.
 
 ### Перед отправкой
+
+##### Ниже приведены некоторые советы, которые помогут вам при составлении отчета или избежать этого.
+
+Если на странице отсутствует что-то, что было там ранее, то перед созданием отчета убедитесь, что проблема возникла именно из-за фильтра Fuck Fuckadblock. Вы должны понимать, что фраза "Отключите блокировщик рекламы/антивирус/файрвол и обновите страницу" должна восприниматься вами как "снимите штаны и встаньте в позу раком", **никогда не отключайте их**, по крайней мере на основном компьютере. Для тестирования лучше использовать виртуальную машину, если такой возможности не представляется, то отключите **только** подписку Fuck Fuckadblock, оставив при этом остальные подписки и если проблема действительно в ней, [бегите делать отчет](https://github.com/bogachenko/fuckfuckadblock/issues/new?template=ru-RU.md). Если проблема не в Fuck Fuckadblock, а в какой-то другой подписке, то, пожалуйста, отключите свои фильтры по порядку. Отключил один фильтр, проверил, проблема не в нем? Включил его, перешел к другому и так далее. Если вы обнаружите проблему, напишите об этом ее разработчикам, не мне.
+
 * [Посмотрите](https://github.com/bogachenko/fuckfuckadblock/issues) может быть, ваша проблема уже решена.
 * Другая помощь:
    * Проверьте, включен ли у вас только один блокировщик рекламы.
@@ -62,7 +73,6 @@ _Suffer - if you bought an Apple product._
    * Попробуйте обновить или повторно подписаться на список Fuck Fuckadblock.
    * [Отключите все расширения](https://github.com/bogachenko/fuckfuckadblock/wiki/Problematic-extensions), кроме вашего блокировщика рекламы.
    * Проверьте, включен ли ваш JavaScript, [протестируйте это](http://activatejavascript.org/).
-   * Включите только те списки фильтров, которые вам действительно нужны, слишком много может сделать ваш браузер безответным, отключите или удалите ваши персональные фильтры.
    * Попробуйте этот список в другим браузером.
 
 ### Неподдерживаемые сайты
@@ -90,6 +100,8 @@ _Прочтите подробную статью об [неподдержива
 
 **IOS и macOS**
 
-Ввиду кастрированных операционных систем, созданных Apple, а также постоянных исправлений API, которые понадобятся для блокировки того или иного на странице (Apple борется с блокировкой рекламы), полная функциональность не гарантируется. Кроме того, насколько я знаю, кастрированный API работает только в браузере Safari, в других браузерах работа не гарантируется в принципе, от слова вообще.
+Ввиду кастрированных операционных систем, созданных Apple, а также постоянных исправлений API, которые понадобятся для блокировки того или иного на странице (Apple борется с блокировкой рекламы), полная функциональность не гарантируется.
 
-_Страдайте - если вы купили продукты Apple._
+**AdGuard для Windows**
+
+Не рекомендуется использовать программы Virtual Private Network (VPN) с AdGuard для Windows. Использование такой связки обычно не является хорошей идеей, потому что запросы зашифрованы, а это означает, что контент не фильтруется, что делает мой список и списки других людей (например, Easylist) бесполезными. Если вы все еще хотите использовать такую связку, то [установите AdGuard Антибаннер](https://adguard.com/ru/adguard-browser-extension/overview.html) (в обычном режиме без VPN, я рекомендую, поставить AdGuard Антибаннер на паузу, чтобы не было конфликтов с AdGuard для Windows, но когда планируете используйте VPN, то включайте AdGuard Антибаннер).

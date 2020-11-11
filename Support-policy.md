@@ -11,6 +11,8 @@ I have no prejudices, I will support all users as far as possible, but please, w
 
 If the page is missing something that was previously there, make sure that the problem occurred because of the Fuck Fuckadblock filter before creating the report. You should understand that the phrase "Disable an adblocker/antivirus/firewall and refresh the page" should be perceived by you as "take off your pants and stand in the doggie position", **never disable them**, at least on the main computer. It is better to use a virtual machine for testing, if this is not possible, then disable **only** the Fuck Fuckadblock subscription, while leaving the other subscriptions, and if the problem is really there, [run to make a report](https://github.com/bogachenko/fuckfuckadblock/issues/new?template=en-US.md). If the problem is not in the Fuck Fuckadblock, but in some other subscription, then please disable your filters in order. Disabled one filter, checked, the problem is not in it? Turned it on, and moved on to another one, and so on. If you find a problem, write about it to its developers, not me.
 
+Next, about popups, all of them are solvable, except for annoying notifications/alerts in browsers. They are not related to advertising, but judging by the reaction of users, they are no less concerned. You can read more information [here](https://github.com/bogachenko/fuckfuckadblock/wiki/PUSH-API#article-in-english-language).
+
 * [Look](https://github.com/bogachenko/fuckfuckadblock/issues) maybe your issue is already solved.
 * Other help:
    * Check if you only have one adblocker enabled.
@@ -65,6 +67,8 @@ It is not recommended to use Virtual Private Network (VPN) programs with AdGuard
 
 Если на странице отсутствует что-то, что было там ранее, то перед созданием отчета убедитесь, что проблема возникла именно из-за фильтра Fuck Fuckadblock. Вы должны понимать, что фраза "Отключите блокировщик рекламы/антивирус/файрвол и обновите страницу" должна восприниматься вами как "снимите штаны и встаньте в позу раком", **никогда не отключайте их**, по крайней мере на основном компьютере. Для тестирования лучше использовать виртуальную машину, если такой возможности не представляется, то отключите **только** подписку Fuck Fuckadblock, оставив при этом остальные подписки и если проблема действительно в ней, [бегите делать отчет](https://github.com/bogachenko/fuckfuckadblock/issues/new?template=ru-RU.md). Если проблема не в Fuck Fuckadblock, а в какой-то другой подписке, то, пожалуйста, отключите свои фильтры по порядку. Отключил один фильтр, проверил, проблема не в нем? Включил его, перешел к другому и так далее. Если вы обнаружите проблему, напишите об этом ее разработчикам, не мне.
 
+Далее, о всплывающих окнах, все они разрешимы, за исключением раздражающих уведомлений/предупреждений в браузерах. Они не имеют отношения к рекламе, но, судя по реакции пользователей, их это волнует не меньше. Более подробную информацию вы можете прочитать [здесь](https://github.com/bogachenko/fuckfuckadblock/wiki/PUSH-API#%D0%A1%D1%82%D0%B0%D1%82%D1%8C%D1%8F-%D0%BD%D0%B0-%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%BC-%D1%8F%D0%B7%D1%8B%D0%BA%D0%B5).
+
 * [Посмотрите](https://github.com/bogachenko/fuckfuckadblock/issues) может быть, ваша проблема уже решена.
 * Другая помощь:
    * Проверьте, включен ли у вас только один блокировщик рекламы.
@@ -104,4 +108,4 @@ _Прочтите подробную статью об [неподдержива
 
 **AdGuard для Windows**
 
-Не рекомендуется использовать программы Virtual Private Network (VPN) с AdGuard для Windows. Использование такой связки обычно не является хорошей идеей, потому что запросы зашифрованы, а это означает, что контент не фильтруется, что делает мой список и списки других людей (например, Easylist) бесполезными. Если вы все еще хотите использовать такую связку, то [установите AdGuard Антибаннер](https://adguard.com/ru/adguard-browser-extension/overview.html) (в обычном режиме без VPN, я рекомендую, поставить AdGuard Антибаннер на паузу, чтобы не было конфликтов с AdGuard для Windows, но когда планируете используйте VPN, то включайте AdGuard Антибаннер).
+Не рекомендуется использовать программы Virtual Private Network (VPN) с AdGuard для Windows. Использование такой связки обычно не является хорошей идеей, потому что запросы зашифрованы, а это означает, что контент не фильтруется, что делает мой список и списки других людей (например, Easylist) бесполезными. Если вы все еще хотите использовать такую связку, то [установите AdGuard Антибаннер](https://adguard.com/ru/adguard-browser-extension/overview.html) (в обычном режиме без VPN, я рекомендую, поставить AdGuard Антибаннер на паузу, чтобы не было конфликтов с AdGuard для Windows, но когда планируете использовать VPN, то включайте AdGuard Антибаннер).

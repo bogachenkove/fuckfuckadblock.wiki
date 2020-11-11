@@ -2,8 +2,7 @@
 
 ## Support policy
 
-### General rule
-I have no prejudices, I will support all users as far as possible, but please, when making a report, adhere to the language standard, only Russian or English. I speak only these languages and I do not want to resort to an online translator to answer you. Please respect others.
+_I have no prejudices, I will support all users as far as possible, but please, when making a report, adhere to the language standard, only Russian or English. I speak only these languages and I do not want to resort to an online translator to answer you. Please respect others._
 
 ### Before posting
 
@@ -44,7 +43,7 @@ or
 1. Open the request logger and manually block a domain with ads, most often from Google, for a specific domain.
 2. Use the eyedropper to block empty space from ads, cookie-banners, GDPR windows and social media networks.
 
-### Unsupported and semi-supported
+### Unsupported and semi-supported products
 **Adblock и Adblock Plus**
 
 These extensions have functional limitations. Most of the scriptlets that I use in this sheet are not provided for in the extensions in question, they will only appear there when the authors of these extensions write them, and until then, the Fuck Fuckadblock list is not supported for Adblock and Adblock Plus.
@@ -61,8 +60,7 @@ It is not recommended to use Virtual Private Network (VPN) programs with AdGuard
 
 ## Политика поддержки
 
-### Общее правило
-У меня нет предубеждений, я буду поддерживать всех пользователей, насколько это возможно, но, пожалуйста, при составлении отчета придерживайтесь стандарта языка, только русский или английский. Я говорю только на этих языках, и я не хочу прибегать к онлайн-переводчику, чтобы ответить вам. Пожалуйста, уважайте других.
+_У меня нет предубеждений, я буду поддерживать всех пользователей, насколько это возможно, но, пожалуйста, при составлении отчета придерживайтесь стандарта языка, только русский или английский. Я говорю только на этих языках, и я не хочу прибегать к онлайн-переводчику, чтобы ответить вам. Пожалуйста, уважайте других._
 
 ### Перед отправкой
 

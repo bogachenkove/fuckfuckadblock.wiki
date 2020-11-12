@@ -58,7 +58,7 @@ It is not recommended to use Virtual Private Network (VPN) programs with AdGuard
 
 **AdGuard Content Blocker**
 
-This application does not have and will not have support for scriptlets, which means that the work of Fuck Fuck adblock is not possible there.
+This application does not and will not have scriptlets support, which means that Fuck Fuckadblock cannot work there.
 ***
 ###### Статья на русском языке
 
@@ -120,4 +120,4 @@ _Прочтите подробную статью об [неподдержива
 
 **AdGuard Content Blocker**
 
-Это приложение не имеет и не будет иметь поддержки скриптлетов, а значит, работа Fuck Fuck adblock там невозможна.
+Это приложение не имеет и не будет иметь поддержки скриптлетов, а это значит, что Fuck Fuckadblock не может там работать.

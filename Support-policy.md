@@ -55,6 +55,10 @@ In view of the castrated operating systems created by Apple, as well as the perm
 **AdGuard for Windows**
 
 It is not recommended to use Virtual Private Network (VPN) programs with AdGuard for Windows. Using such a bundle is usually not a good idea, because the requests are encrypted, which means that the content is not filtered, which makes my list and the lists of other people (eg Easylist) useless. If you still want to use such a bundle, then [install AdGuard AdBlocker](https://adguard.com/en/adguard-browser-extension/overview.html) (in normal mode without VPN, I recommend that you pause AdGuard AdBlocker to avoid conflicts with AdGuard for Windows, but when you plan to use a VPN, turn on AdGuard AdBlocker).
+
+**AdGuard Content Blocker**
+
+This application does not have and will not have support for scriptlets, which means that the work of Fuck Fuck adblock is not possible there.
 ***
 ###### Статья на русском языке
 
@@ -113,3 +117,7 @@ _Прочтите подробную статью об [неподдержива
 **AdGuard для Windows**
 
 Не рекомендуется использовать программы Virtual Private Network (VPN) с AdGuard для Windows. Использование такой связки обычно не является хорошей идеей, потому что запросы зашифрованы, а это означает, что контент не фильтруется, что делает мой список и списки других людей (например, Easylist) бесполезными. Если вы все еще хотите использовать такую связку, то [установите AdGuard Антибаннер](https://adguard.com/ru/adguard-browser-extension/overview.html) (в обычном режиме без VPN, я рекомендую, поставить AdGuard Антибаннер на паузу, чтобы не было конфликтов с AdGuard для Windows, но когда планируете использовать VPN, то включайте AdGuard Антибаннер).
+
+**AdGuard Content Blocker**
+
+Это приложение не имеет и не будет иметь поддержки скриптлетов, а значит, работа Fuck Fuck adblock там невозможна.

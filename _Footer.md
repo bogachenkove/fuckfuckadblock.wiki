@@ -1,1 +1,1 @@
-Fuck Fuckadblock - Don't fuck my ad blocker!
+Fuck Fuckadblock — Don't fuck my ad blocker!

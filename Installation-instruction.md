@@ -39,9 +39,11 @@ You can check the correctness of setting the list by opening "AdGuard Settings".
 
 * In the Adguard desktop application find the "Antibanner" tab, in this window find and click on the green "Filter editor" button. After opening the "Filter editor" window on the right there will be a column "Installed filters" in it you will find my list.
 
-* In the Adguard program for your phone, find the "Content Blocking" tab > "Filters" > "Custom filters."
+* In the Adguard program for your phone, find the "Content Blocking" tab > "Filters" > "Custom filters". When you open your own filters page, find and make sure the Fuck Fuckadblock list is enabled in your user section.
 
 _Congratulations on installing the Fuck Fuckadblock filter, you are awesome!_
+
+`Method 2.`
 
 ***
 ###### Статья на русском языке
@@ -85,11 +87,13 @@ _Поздравляем с установкой фильтра Fuck Fuckadblock,
 
 * Если вы установили этот лист в браузерное расширение, то перейдите во вкладку "Фильтры" в самом низу странице найдите пункт "Собственные" и перейдите в него. Мой фильтр будет установлен здесь, убедитесь, что он включен.
 
-* В настольном приложении Adguard найдите вкладку «Анти-Баннер», в этом окне найдите и нажмите зеленую кнопку "Редактор фильтров". После открытия окна «Редактор фильтров» справа будет столбец "Установленные фильтры", в нем вы найдете мой список.
+* В настольном приложении Adguard найдите вкладку "Антибаннер", в этом окне найдите и нажмите зеленую кнопку "Редактор фильтров". После открытия окна "Редактор фильтров" справа будет столбец "Установленные фильтры", в нем вы найдете мой список.
 
 * В программе Adguard для телефона найдите вкладку "Блокировка контента" > "Фильтры" > "Собственные фильтры". Открыв страницу "Собственные фильтры"  найдите и убедитесь, что список Fuck Fuckadblock включен в вашем пользовательском разделе.
 
+_Поздравляем с установкой фильтра Fuck Fuckadblock, вы великолепны!_
+
 `Метод 2.`
 
-_Поздравляем с установкой фильтра Fuck Fuckadblock, вы великолепны!_
+
 

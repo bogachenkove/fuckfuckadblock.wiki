@@ -48,9 +48,9 @@ or
 
 These extensions have functional limitations. Most of the scriptlets that I use in this sheet are not provided for in the extensions in question, they will only appear there when the authors of these extensions write them, and until then, the Fuck Fuckadblock list is not supported for Adblock and Adblock Plus.
 
-**IOS и macOS**
+**iOS и macOS**
 
-In view of the castrated operating systems created by Apple, as well as the permanent API fixes that will be needed to block this or that on the page (Apple is fighting ad blocking), full performance is not guaranteed.
+Based on the fact that Apple operating systems are all castrated, and taking into account the constant reduction of user APIs and the refusal to add them, which will be necessary to block ads, full functionality on these operating systems is not guaranteed. At the moment, ad blocking in iOS and macOS is carried out at the most primitive level. I'm saying that only simple ads are removed, and complex modifiers in ad blocking programs are not provided for these operating systems. You can track the addition of the Blocking API [here](https://developer.apple.com/documentation/safariservices/safari_web_extensions/assessing_your_safari_web_extension_s_browser_compatibility), you will need `BlockingResponse` and `Blocking requests`.
 
 **AdGuard Content Blocker**
 
@@ -110,9 +110,9 @@ _Прочтите подробную статью об [неподдержива
 
 Эти расширения имеет функциональные ограничения. Большинство скриптлетов которые я использую в этом листе, не предусмотренны в расширениях о которых идет речь, они появятся там, только тогда когда авторы этих расширений их напишут, а до тех пох список Fuck Fuckadblock не поддерживается для Adblock и Adblock Plus.
 
-**IOS и macOS**
+**iOS и macOS**
 
-Ввиду кастрированных операционных систем, созданных Apple, а также постоянных исправлений API, которые понадобятся для блокировки того или иного на странице (Apple борется с блокировкой рекламы), полная функциональность не гарантируется.
+Исходя из того, что операционные системы Apple все кастрированы, а если еще учесть постоянные урезания пользовательских API-интерфейсов и отказ от их добавления, которые будут необходимы для блокировки рекламы, полная функциональность на этих операционных системах не гарантируется. На данный момент блокировка рекламы в iOS и macOS осуществляется на самом примитивном уровне. Я говорю, что удаляются только простые объявления, а сложные модификаторы в программах блокировки рекламы не предусмотрены для этих операционных систем. Вы можете отследить добавление Blocking API здесь, вам потребуются `BlockingResponse` и `Blocking requests`.
 
 **AdGuard Content Blocker**
 

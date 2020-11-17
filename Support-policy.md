@@ -29,12 +29,14 @@ Some sites I can't add.
 _Read a detailed article on [unsupported sites](https://github.com/bogachenko/fuckfuckadblock/wiki/Unsupported-sites/)._
 
 ### Known issues
+
 * Breaks social and media block lists, for example `Fanboy's Social Blocking List`, `AdGuard Social Media filter`.
 * Breaks GDPR window blocking lists and cookie-banners, for example `I don't care about cookies`, `EasyList Cookie List`.
 * Leaves blank spaces from blocked advertising.
 * Leaves unblockable ads.
 
 **To avoid problems with the Fuck Fuckadblock**
+
 1. Unsubscribe from the Fuck Fuckadblock.
 2. Find the best solution to your problems with anti-adblock/pop-up windows on `https://adblockplus.org/en/subscriptions/`, `https://github.com/`, `https://gitlab.com/` or `https://filterlists.com/`, for example.
 
@@ -44,13 +46,14 @@ or
 2. Use the eyedropper to block empty space from ads, cookie-banners, GDPR windows and social media networks.
 
 ### Unsupported and semi-supported products
+
 **Adblock и Adblock Plus**
 
 These extensions have functional limitations. Most of the scriptlets that I use in this sheet are not provided for in the extensions in question, they will only appear there when the authors of these extensions write them, and until then, the Fuck Fuckadblock list is not supported for Adblock and Adblock Plus.
 
 **iOS и macOS**
 
-Based on the fact that Apple operating systems are all castrated, and taking into account the constant reduction of user APIs and the refusal to add them, which will be necessary to block ads, full functionality on these operating systems is not guaranteed. At the moment, ad blocking in iOS and macOS is carried out at the most primitive level. I'm saying that only simple ads are removed, and complex modifiers in ad blocking programs are not provided for these operating systems. You can track the addition of the Blocking API [here](https://developer.apple.com/documentation/safariservices/safari_web_extensions/assessing_your_safari_web_extension_s_browser_compatibility), you will need `BlockingResponse` and `Blocking requests`.
+Based on the fact that Apple operating systems are all castrated, and taking into account the constant reduction of user APIs and the refusal to add them, which will be necessary to block ads, full functionality on these operating systems is not guaranteed. At the moment, ad blocking in iOS and macOS is carried out at the most primitive level. Only simple ads are removed, and complex modifiers in ad blocking programs are not provided for these operating systems. You can track the addition of the Blocking API [here](https://developer.apple.com/documentation/safariservices/safari_web_extensions/assessing_your_safari_web_extension_s_browser_compatibility), you will need `BlockingResponse` and `Blocking requests`.
 
 **AdGuard Content Blocker**
 
@@ -91,12 +94,14 @@ _У меня нет предубеждений, я буду поддержива
 _Прочтите подробную статью об [неподдерживаемых сайтах](https://github.com/bogachenko/fuckfuckadblock/wiki/Unsupported-sites/)._
 
 ### Известные проблемы
+
 * Ломает списки блокировки социальных и медиа сетей, например `Fanboy's Social Blocking List`, `AdGuard Social Media filter`.
 * Ломает списки блокировки GDPR окон и cookie-баннеров, например `I don't care about cookies`, `EasyList Cookie List`.
 * Оставляет пустые места от заблокированной рекламы.
 * Оставляет не заблокированную рекламу.
 
 **Чтобы избежать проблем с Fuck Fuckadblock**
+
 1. Отпишитесь от Fuck Fuckadblock.
 2. Найдите лучшее решение ваших проблем с антиадблоком/всплывающими окнами на `https://adblockplus.org/ru/subscriptions/`, `https://github.com/`, `https://gitlab.com/` или `https://filterlists.com/`, например.
 
@@ -106,13 +111,14 @@ _Прочтите подробную статью об [неподдержива
 2. Используйте пипетку, чтобы блокировать пустое пространство от рекламы, cookie-баннеров, окон GDPR и социальных сетей.
 
 ### Неподдерживаемые и полу-поддерживаемые продукты
+
 **Adblock и Adblock Plus**
 
 Эти расширения имеет функциональные ограничения. Большинство скриптлетов которые я использую в этом листе, не предусмотренны в расширениях о которых идет речь, они появятся там, только тогда когда авторы этих расширений их напишут, а до тех пох список Fuck Fuckadblock не поддерживается для Adblock и Adblock Plus.
 
 **iOS и macOS**
 
-Исходя из того, что операционные системы Apple все кастрированы, а если еще учесть постоянные урезания пользовательских API-интерфейсов и отказ от их добавления, которые будут необходимы для блокировки рекламы, полная функциональность на этих операционных системах не гарантируется. На данный момент блокировка рекламы в iOS и macOS осуществляется на самом примитивном уровне. Я говорю, что удаляются только простые объявления, а сложные модификаторы в программах блокировки рекламы не предусмотрены для этих операционных систем. Вы можете отследить добавление Blocking API здесь, вам потребуются `BlockingResponse` и `Blocking requests`.
+Исходя из того, что операционные системы Apple все кастрированы, а если еще учесть постоянные урезания пользовательских API-интерфейсов и отказ от их добавления, которые будут необходимы для блокировки рекламы, полная функциональность на этих операционных системах не гарантируется. На данный момент блокировка рекламы в iOS и macOS осуществляется на самом примитивном уровне. Удаляются, только простые объявления, а сложные модификаторы в программах блокировки рекламы не предусмотрены для этих операционных систем. Вы можете отследить добавление Blocking API здесь, вам потребуются `BlockingResponse` и `Blocking requests`.
 
 **AdGuard Content Blocker**
 

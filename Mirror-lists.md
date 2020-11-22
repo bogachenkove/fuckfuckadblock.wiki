@@ -9,6 +9,8 @@ CDN (Content Delivery Network) is a geographically distributed network infrastru
 
 CDN (Content Delivery Network) — это географически распределённая сетевая инфраструктура, позволяющая оптимизировать доставку содержимого конечным пользователям. Использование CDN способствует увеличению скорости загрузки содержимого в точках присутствия сети CDN.
 ***
-* https://raw.githack.com/bogachenko/fuckfuckadblock/master/fuckfuckadblock.txt
-* https://cdn.statically.io/gh/bogachenko/fuckfuckadblock/master/fuckfuckadblock.txt
-* https://cdn.jsdelivr.net/gh/bogachenko/fuckfuckadblock/fuckfuckadblock.txt
+* `https://raw.githack.com/bogachenko/fuckfuckadblock/master/fuckfuckadblock.txt`
+* `https://cdn.statically.io/gh/bogachenko/fuckfuckadblock/master/fuckfuckadblock.txt`
+* `https://cdn.jsdelivr.net/gh/bogachenko/fuckfuckadblock/fuckfuckadblock.txt`
+* `https://ghcdn.rawgit.org/bogachenko/fuckfuckadblock/master/fuckfuckadblock.txt`
+* `https://gitcdn.xyz/repo/bogachenko/fuckfuckadblock/master/fuckfuckadblock.txt`

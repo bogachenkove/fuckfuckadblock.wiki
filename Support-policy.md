@@ -4,13 +4,17 @@
 
 _I have no prejudices, I will support all users as far as possible, but please, when making a report, adhere to the language standard, only Russian or English. I speak only these languages and I do not want to resort to an online translator to answer you. Please respect others._
 
-### Before posting
+### Report
 
 ##### Below are some tips that will help you when making a report or avoid it.
 
 If the page is missing something that was previously there, make sure that the problem occurred because of the Fuck Fuckadblock filter before creating the report. You should understand that the phrase "Disable an adblocker/antivirus/firewall and refresh the page" should be perceived by you as "take off your pants and stand in the doggie position", **never disable them**, at least on the main computer. It is better to use a virtual machine for testing, if this is not possible, then disable **only** the Fuck Fuckadblock subscription, while leaving the other subscriptions, and if the problem is really there, [run to make a report](https://github.com/bogachenko/fuckfuckadblock/issues/new?template=en-US.md). If the problem is not in the Fuck Fuckadblock, but in some other subscription, then please disable your filters in order. Did you disable one filter, checked, the problem is not in it? Please enable it and go to another filter, etc. If you find a problem, write about it to its developers, not me.
 
-Next, about popups, all of them are solvable, except for annoying notifications/alerts in browsers. They are not related to advertising, but judging by the reaction of users, they are no less concerned. You can read more information [here](https://github.com/bogachenko/fuckfuckadblock/wiki/PUSH-API#article-in-english-language).
+Pop-ups with advertisements, they are all solvable, except for:
+* Annoying notifications/alerts in browsers. They are not related to advertising, but judging by the reaction of users, they are no less concerned. You can read more information [here](https://github.com/bogachenko/fuckfuckadblock/wiki/PUSH-API#article-in-english-language).
+* Independent (without your direct actions) opening sites with advertising. In this case, this behavior means that your computer is infected with a virus. My list in this case will not help you much, the only thing I can advise you is to check your computer for viruses (I recommend, AdwCleaner, ESET NOD32 or Dr. Web, install one of them). Please also pay attention to the plugins and extensions in your browser, you may find unknown add-ons, they may be advertising.
+
+#### Before sending a report
 
 * [Look](https://github.com/bogachenko/fuckfuckadblock/issues) maybe your issue is already solved.
 * Other help:
@@ -69,13 +73,17 @@ It is not recommended to use Virtual Private Network (VPN) programs with AdGuard
 
 _У меня нет предубеждений, я буду поддерживать всех пользователей, насколько это возможно, но, пожалуйста, при составлении отчета придерживайтесь стандарта языка, только русский или английский. Я говорю только на этих языках, и я не хочу прибегать к онлайн-переводчику, чтобы ответить вам. Пожалуйста, уважайте других._
 
-### Перед отправкой
+### Репорт
 
 ##### Ниже приведены некоторые советы, которые помогут вам при составлении отчета или избежать этого.
 
 Если на странице отсутствует что-то, что было там ранее, то перед созданием отчета убедитесь, что проблема возникла именно из-за фильтра Fuck Fuckadblock. Вы должны понимать, что фраза "Отключите блокировщик рекламы/антивирус/файрвол и обновите страницу" должна восприниматься вами как "снимите штаны и встаньте в позу раком", **никогда не отключайте их**, по крайней мере на основном компьютере. Для тестирования лучше использовать виртуальную машину, если такой возможности не представляется, то отключите **только** подписку Fuck Fuckadblock, оставив при этом остальные подписки и если проблема действительно в ней, [бегите делать отчет](https://github.com/bogachenko/fuckfuckadblock/issues/new?template=ru-RU.md). Если проблема не в Fuck Fuckadblock, а в какой-то другой подписке, то, пожалуйста, отключите свои фильтры по порядку. Вы отключили один фильтр, проверили, проблема не в этом? Пожалуйста, включите его и перейдите к другому фильтру и т.д.. Если вы обнаружите проблему, напишите об этом ее разработчикам, не мне.
 
-Далее, о всплывающих окнах, все они разрешимы, за исключением раздражающих уведомлений/предупреждений в браузерах. Они не имеют отношения к рекламе, но, судя по реакции пользователей, их это волнует не меньше. Более подробную информацию вы можете прочитать [здесь](https://github.com/bogachenko/fuckfuckadblock/wiki/PUSH-API#%D0%A1%D1%82%D0%B0%D1%82%D1%8C%D1%8F-%D0%BD%D0%B0-%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%BC-%D1%8F%D0%B7%D1%8B%D0%BA%D0%B5).
+Всплывающие окнах с рекламой, все они решаемы, за исключением:
+* Раздражающих уведомлений/предупреждений в браузерах. Они не имеют отношения к рекламе, но, судя по реакции пользователей, их это волнует не меньше. Более подробную информацию вы можете прочитать [здесь](https://github.com/bogachenko/fuckfuckadblock/wiki/PUSH-API#%D0%A1%D1%82%D0%B0%D1%82%D1%8C%D1%8F-%D0%BD%D0%B0-%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%BC-%D1%8F%D0%B7%D1%8B%D0%BA%D0%B5).
+* Самопроизвольное (без ваших прямых действий) открытие сайтов с рекламой. В этом случае такое поведение означает, что ваш компьютер заражен вирусом. Мой список в данном случае вам не сильно поможет, единственное, что я могу вам посоветовать, это проверить компьютер на вирусы (рекомендую, AdwCleaner, ESET NOD32 или Dr.Web, установите один из них). Пожалуйста, также обратите внимание на плагины и расширения в вашем браузере, вы можете найти неизвестные дополнения, они могут быть рекламными.
+
+#### Перед отправкой репорта
 
 * [Посмотрите](https://github.com/bogachenko/fuckfuckadblock/issues) может быть, ваша проблема уже решена.
 * Другая помощь:
@@ -118,7 +126,7 @@ _Прочтите подробную статью об [неподдержива
 
 **iOS и macOS**
 
-Исходя из того, что операционные системы Apple все кастрированы, а если еще учесть постоянные урезания пользовательских API-интерфейсов и отказ от их добавления, которые будут необходимы для блокировки рекламы, полная функциональность на этих операционных системах не гарантируется. На данный момент блокировка рекламы в iOS и macOS осуществляется на самом примитивном уровне. Удаляются, только простые объявления, а сложные модификаторы в программах блокировки рекламы не предусмотрены для этих операционных систем. Вы можете отследить добавление Blocking API здесь, вам потребуются `BlockingResponse` и `Blocking requests`.
+Исходя из того, что операционные системы Apple все кастрированы, а если еще учесть постоянные урезания пользовательских API-интерфейсов и отказ от их добавления, которые будут необходимы для блокировки рекламы, полная функциональность на этих операционных системах не гарантируется. На данный момент блокировка рекламы в iOS и macOS осуществляется на самом примитивном уровне. Удаляются, только простые объявления, а сложные модификаторы в программах блокировки рекламы не предусмотрены для этих операционных систем. Вы можете отследить добавление Blocking API [здесь](https://developer.apple.com/documentation/safariservices/safari_web_extensions/assessing_your_safari_web_extension_s_browser_compatibility), вам потребуются `BlockingResponse` и `Blocking requests`.
 
 **AdGuard Content Blocker**
 

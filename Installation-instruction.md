@@ -9,7 +9,7 @@ _Use only one ad blocker in your browser!_
 
 In a couple of clicks you can install the filter using this link - [subscribe](https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/bogachenko/fuckfuckadblock/master/fuckfuckadblock.txt&title=Fuck%20Fuckadblock).
 
-After clicking on the link located above, a warning window will appear asking you to confirm the installation. The message in this window will look like this: "Add the following address to custom filter lists?". Please click the "OK" button to add this list to your custom filter lists. After clicking the "OK" button, the list of Fuck Fuckadblock filters will be installed.
+After clicking on the link that is located above, a new window will open asking you to confirm the installation. In this window there will be an inscription, in boring bold text, the name of the subscription will be written there, in your case - Fuck Fuckadblock, and below is a direct link to this filter, to the right of these inscriptions there will be a gray "SUBSCRIBE" button, click it. After clicking the "SUBSCRIBE" button, the Fuck Fuckadblock filter list will be installed.
 
 You can check whether the list is installed correctly by opening the "uBlock Origin — Dashboard" and going to the "Filter lists" tab. Scroll down to the bottom of the screen and make sure the Fuck Fuckadblock list is enabled in your user section.
 
@@ -72,7 +72,7 @@ _Используйте, только один блокировщик рекла
 
 За пару кликов вы можете установить фильтр по этой ссылке - [подписаться](https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/bogachenko/fuckfuckadblock/master/fuckfuckadblock.txt&title=Fuck%20Fuckadblock).
 
-После нажатия на ссылку, расположенную выше, появится предупреждающее окно с просьбой подтвердить установку. Сообщение в этом окне будет выглядеть так: "Добавить следующий адрес к пользовательским спискам фильтров?". Пожалуйста, нажмите кнопку "ОК", чтобы добавить этот список в свои пользовательские списки фильтров. После нажатия кнопки "ОК" будет установлен список фильтров Fuck Fuckadblock.
+После нажатия на ссылку, расположенную выше, откроется новое окно с просьбой подтвердить установку. В этом окне будет надпись, скучным жирным текстом там будет написано название подписки, в вашем случае - Fuck Fuckadblock, а ниже прямая ссылка на этот фильтр, справа от этих надписей будет серая кнопка "ПОДПИСАТЬСЯ", нажмите на нее. После нажатия кнопки "ПОДПИСАТЬСЯ" будет установлен список фильтров Fuck Fuckadblock.
 
 Вы можете проверить правильность установки списка, открыв "Панель управления — uBlock Origin" и перейдя на вкладку "Списки фильтров". Прокрутите страницу до нижней части экрана и убедитесь, что список Fuck Fuckadblock включен в вашем пользовательском разделе.
 

@@ -16,6 +16,8 @@ Pop-ups with advertisements, they are all solvable, except for:
 
 #### Before sending a report
 
+_[Check links](https://github.com/bogachenko/fuckfuckadblock/wiki/Checking-links#article-in-english-language) using antivirus software and if you find potentially dangerous content on the page, indicate this in the report._
+
 * [Look](https://github.com/bogachenko/fuckfuckadblock/issues) maybe your issue is already solved.
 * Other help:
    * Check if you only have one adblocker enabled.
@@ -25,7 +27,6 @@ Pop-ups with advertisements, they are all solvable, except for:
    * [Disable all extensions](https://github.com/bogachenko/fuckfuckadblock/wiki/Problematic-extensions) except your an adblocker.
    * Check if your JavaScript is enabled, [test it](http://activatejavascript.org/).
    * Try this list in a different browser.
-   * I would appreciate it if you checked the links you publish with antivirus software.
 
 ### Unsupported sites
 
@@ -86,6 +87,8 @@ _У меня нет предубеждений, я буду поддержива
 
 #### Перед отправкой репорта
 
+_[Проверьте ссылки](https://github.com/bogachenko/fuckfuckadblock/wiki/Checking-links#%D0%A1%D1%82%D0%B0%D1%82%D1%8C%D1%8F-%D0%BD%D0%B0-%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%BC-%D1%8F%D0%B7%D1%8B%D0%BA%D0%B5) с помощью антивирусного программного обеспечения и, если вы обнаружите потенциально опасный контент на странице, укажите это в репорте._
+
 * [Посмотрите](https://github.com/bogachenko/fuckfuckadblock/issues) может быть, ваша проблема уже решена.
 * Другая помощь:
    * Проверьте, включен ли у вас только один блокировщик рекламы.
@@ -95,7 +98,6 @@ _У меня нет предубеждений, я буду поддержива
    * [Отключите все расширения](https://github.com/bogachenko/fuckfuckadblock/wiki/Problematic-extensions), кроме вашего блокировщика рекламы.
    * Проверьте, включен ли ваш JavaScript, [протестируйте это](http://activatejavascript.org/).
    * Попробуйте этот список в другим браузером.
-   * Я был бы признателен, если бы вы проверили ссылки, которые публикуете, с помощью антивирусного программного обеспечения.
 
 ### Неподдерживаемые сайты
 

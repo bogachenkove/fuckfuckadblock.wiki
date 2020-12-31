@@ -25,6 +25,7 @@ Pop-ups with advertisements, they are all solvable, except for:
    * [Disable all extensions](https://github.com/bogachenko/fuckfuckadblock/wiki/Problematic-extensions) except your an adblocker.
    * Check if your JavaScript is enabled, [test it](http://activatejavascript.org/).
    * Try this list in a different browser.
+   * I would appreciate it if you checked the links you publish with antivirus software.
 
 ### Unsupported sites
 
@@ -63,7 +64,7 @@ Based on the fact that Apple operating systems are all castrated, and taking int
 
 This application does not and will not have scriptlets support, which means that Fuck Fuckadblock cannot work there.
 
-**AdGuard for Windows/Android/Mac with VPN**
+**VPN programs and Adguard**
 
 It is not recommended to use Virtual Private Network (VPN) programs with AdGuard for Windows/Android/Mac. Using such a bundle is usually not a good idea, because the VPN application makes requests encrypted, which means that the content is not filtered, which makes my list and other people's lists (for example, Easylist) useless. If you still want to use such a bundle, then install the AdGuard AdBlocker extension in your browser (in normal mode without VPN, I recommend to pause AdGuard AdBlocker so that there are no conflicts with AdGuard for Windows/Android/Mac, but when you plan to use VPN, enable AdGuard AdBlocker).
 ***
@@ -94,6 +95,7 @@ _У меня нет предубеждений, я буду поддержива
    * [Отключите все расширения](https://github.com/bogachenko/fuckfuckadblock/wiki/Problematic-extensions), кроме вашего блокировщика рекламы.
    * Проверьте, включен ли ваш JavaScript, [протестируйте это](http://activatejavascript.org/).
    * Попробуйте этот список в другим браузером.
+   * Я был бы признателен, если бы вы проверили ссылки, которые публикуете, с помощью антивирусного программного обеспечения.
 
 ### Неподдерживаемые сайты
 
@@ -132,6 +134,6 @@ _Прочтите подробную статью об [неподдержива
 
 Это приложение не имеет и не будет иметь поддержки скриптлетов, а это значит, что Fuck Fuckadblock не может там работать.
 
-**AdGuard для Windows/Android/Mac c VPN**
+**VPN программы и Adguard**
 
 Не рекомендуется использовать программы Virtual Private Network (VPN) с AdGuard для Windows/Android/Mac. Использование такой связки обычно не является хорошей идеей, потому что приложение VPN делает запросы зашифроваными, а это означает, что контент не фильтруется, что делает мой список и списки других людей (например, Easylist) бесполезными. Если вы все еще хотите использовать такую связку, то установите расширение AdGuard Антибаннер в свой браузер (в обычном режиме без VPN, я рекомендую, поставить AdGuard Антибаннер на паузу, чтобы не было конфликтов с AdGuard для Windows/Android/Mac, но когда планируете использовать VPN, включайте AdGuard Антибаннер).

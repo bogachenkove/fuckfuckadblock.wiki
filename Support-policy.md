@@ -12,7 +12,7 @@ If the page is missing something that was previously there, make sure that the p
 
 Pop-ups with advertisements, they are all solvable, except for:
 * Annoying notifications/alerts in browsers. They are not related to advertising, but judging by the reaction of users, they are no less concerned. You can read more information [here](https://github.com/bogachenko/fuckfuckadblock/wiki/PUSH-API#article-in-english-language).
-* Independent (without your direct actions) opening sites with advertising. In this case, this behavior means that your computer is infected with a virus. My list in this case will not help you much, the only thing I can advise you is to check your computer for viruses (I recommend, AdwCleaner, ESET NOD32 or Dr. Web, install one of them). Please also pay attention to the plugins and extensions in your browser, you may find unknown add-ons, they may be advertising.
+* Independent (without your direct actions) opening sites with advertising. In this case, this behavior means that your computer is infected with a virus. My list in this case will not help you much, the only thing I can advise you is to check your computer for viruses (I recommend, AdwCleaner, Malwarebytes, ESET NOD32 or Dr. Web, install one of them). Please also pay attention to the plugins and extensions in your browser, you may find unknown add-ons, they may be advertising.
 
 #### Before sending a report
 
@@ -83,7 +83,7 @@ _У меня нет предубеждений, я буду поддержива
 
 Всплывающие окнах с рекламой, все они решаемы, за исключением:
 * Раздражающих уведомлений/предупреждений в браузерах. Они не имеют отношения к рекламе, но, судя по реакции пользователей, их это волнует не меньше. Более подробную информацию вы можете прочитать [здесь](https://github.com/bogachenko/fuckfuckadblock/wiki/PUSH-API#%D0%A1%D1%82%D0%B0%D1%82%D1%8C%D1%8F-%D0%BD%D0%B0-%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%BC-%D1%8F%D0%B7%D1%8B%D0%BA%D0%B5).
-* Самопроизвольное (без ваших прямых действий) открытие сайтов с рекламой. В этом случае такое поведение означает, что ваш компьютер заражен вирусом. Мой список в данном случае вам не сильно поможет, единственное, что я могу вам посоветовать, это проверить компьютер на вирусы (рекомендую, AdwCleaner, ESET NOD32 или Dr.Web, установите один из них). Пожалуйста, также обратите внимание на плагины и расширения в вашем браузере, вы можете найти неизвестные дополнения, они могут быть рекламными.
+* Самопроизвольное (без ваших прямых действий) открытие сайтов с рекламой. В этом случае такое поведение означает, что ваш компьютер заражен вирусом. Мой список в данном случае вам не сильно поможет, единственное, что я могу вам посоветовать, это проверить компьютер на вирусы (рекомендую, AdwCleaner, Malwarebytes, ESET NOD32 или Dr.Web, установите один из них). Пожалуйста, также обратите внимание на плагины и расширения в вашем браузере, вы можете найти неизвестные дополнения, они могут быть рекламными.
 
 #### Перед отправкой репорта
 

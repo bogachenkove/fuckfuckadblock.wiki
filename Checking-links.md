@@ -15,8 +15,9 @@ Before submitting the report, I would be grateful if you checked the links that 
 **Желательно на сразу нескольких ресурсах и сообщать о найденных проблемах, вот приведены несколько из таких ресурсов.**
 ***
 1. https://www.virustotal.com/gui/home/url
-2. https://vms.drweb.ru/online/
-3. https://opentip.kaspersky.com/
-4. https://transparencyreport.google.com/safe-browsing/search
-5. https://yandex.ru/safety/
-6. https://u.virscan.org/language/en/urlreportlist
+2. https://www.urlvoid.com/
+3. https://vms.drweb.ru/online/
+4. https://opentip.kaspersky.com/
+5. https://transparencyreport.google.com/safe-browsing/search
+6. https://yandex.ru/safety/
+7. https://u.virscan.org/language/en/urlreportlist

@@ -68,6 +68,10 @@ This application does not and will not have scriptlets support, which means that
 **VPN programs and Adguard**
 
 It is not recommended to use Virtual Private Network (VPN) programs with AdGuard for Windows/Android/Mac. Using such a bundle is usually not a good idea, because the VPN application makes requests encrypted, which means that the content is not filtered, which makes my list and other people's lists (for example, Easylist) useless. If you still want to use such a bundle, then install the AdGuard AdBlocker extension in your browser (in normal mode without VPN, I recommend to pause AdGuard AdBlocker so that there are no conflicts with AdGuard for Windows/Android/Mac, but when you plan to use VPN, enable AdGuard AdBlocker).
+
+**Blocking by DNS and Adguard**
+
+Some domains can be blocked at the DNS level (which on some sites do not need to be blocked), in which case they will not get into AdGuard for Windows/Mac/Android. I recommend using the bundle from the AdGuard and AdGuard extensions for Windows/Mac/Android when you use DNS blocking.
 ***
 ###### Статья на русском языке
 
@@ -139,3 +143,7 @@ _Прочтите подробную статью об [неподдержива
 **VPN программы и Adguard**
 
 Не рекомендуется использовать программы Virtual Private Network (VPN) с AdGuard для Windows/Android/Mac. Использование такой связки обычно не является хорошей идеей, потому что приложение VPN делает запросы зашифроваными, а это означает, что контент не фильтруется, что делает мой список и списки других людей (например, Easylist) бесполезными. Если вы все еще хотите использовать такую связку, то установите расширение AdGuard Антибаннер в свой браузер (в обычном режиме без VPN, я рекомендую, поставить AdGuard Антибаннер на паузу, чтобы не было конфликтов с AdGuard для Windows/Android/Mac, но когда планируете использовать VPN, включайте AdGuard Антибаннер).
+
+**Блокировка по DNS и Adguard**
+
+Некоторые домены могут быть заблокированы на уровне DNS (которые на некоторых сайтах блокировать не нужно), и в этом случае он не попадет в AdGuard для Windows/Mac/Android. Я рекомендую использовать связку из расширения AdGuard и AdGuard для Windows/Mac/Android, когда вы используете блокировку по DNS.

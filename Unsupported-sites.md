@@ -54,3 +54,4 @@
 * `bild.de`
 * `aternos.org`
 * `twitch.tv`
+* `memoryhackers.org`

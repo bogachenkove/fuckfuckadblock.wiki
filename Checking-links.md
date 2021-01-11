@@ -21,3 +21,4 @@ Before submitting the report, I would be grateful if you checked the links that 
 5. https://transparencyreport.google.com/safe-browsing/search
 6. https://yandex.ru/safety/
 7. https://u.virscan.org/language/en/urlreportlist
+8. https://app.any.run/

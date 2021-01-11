@@ -22,3 +22,4 @@ Before submitting the report, I would be grateful if you checked the links that 
 6. https://yandex.ru/safety/
 7. https://u.virscan.org/language/en/urlreportlist
 8. https://app.any.run/
+9. https://www.hybrid-analysis.com/

@@ -6,8 +6,6 @@ _I have no prejudices, I will support all users as far as possible, but please, 
 
 ### Report
 
-##### Below are some tips that will help you when making a report or avoid it.
-
 If the page is missing something that was previously there, make sure that the problem occurred because of the Fuck Fuckadblock filter before creating the report. You should understand that the phrase "Disable an adblocker/antivirus/firewall and refresh the page" should be perceived by you as "take off your pants and stand in the doggie position", **never disable them**, at least on the main computer. It is better to use a virtual machine for testing, if this is not possible, then disable **only** the Fuck Fuckadblock subscription, while leaving the other subscriptions, and if the problem is really there, [run to make a report](https://github.com/bogachenko/fuckfuckadblock/issues/new?template=en-US.md). If the problem is not in the Fuck Fuckadblock, but in some other subscription, then please disable your filters in order. Did you disable one filter, checked, the problem is not in it? Please enable it and go to another filter, etc. If you find a problem, write about it to its developers, not me.
 
 Pop-ups with advertisements, they are all solvable, except for:
@@ -81,9 +79,7 @@ _У меня нет предубеждений, я буду поддержива
 
 ### Репорт
 
-##### Ниже приведены некоторые советы, которые помогут вам при составлении отчета или избежать этого.
-
-Если на странице отсутствует что-то, что было там ранее, то перед созданием отчета убедитесь, что проблема возникла именно из-за фильтра Fuck Fuckadblock. Вы должны понимать, что фраза "Отключите блокировщик рекламы/антивирус/файрвол и обновите страницу" должна восприниматься вами как "снимите штаны и встаньте в позу раком", **никогда не отключайте их**, по крайней мере на основном компьютере. Для тестирования лучше использовать виртуальную машину, если такой возможности не представляется, то отключите **только** подписку Fuck Fuckadblock, оставив при этом остальные подписки и если проблема действительно в ней, [бегите делать отчет](https://github.com/bogachenko/fuckfuckadblock/issues/new?template=ru-RU.md). Если проблема не в Fuck Fuckadblock, а в какой-то другой подписке, то, пожалуйста, отключите свои фильтры по порядку. Вы отключили один фильтр, проверили, проблема не в этом? Пожалуйста, включите его и перейдите к другому фильтру и т.д.. Если вы обнаружите проблему, напишите об этом ее разработчикам, не мне.
+Если на странице отсутствует что-то, что было там ранее, то перед созданием отчета убедитесь, что проблема возникла именно из-за фильтра Fuck Fuckadblock. Вы должны понимать, что фраза "Отключите блокировщик рекламы/антивирус/фаервол и обновите страницу" должна восприниматься вами как "снимите штаны и встаньте в позу раком", **никогда не отключайте их**, по крайней мере на основном компьютере. Для тестирования лучше использовать виртуальную машину, если такой возможности не представляется, то отключите **только** подписку Fuck Fuckadblock, оставив при этом остальные подписки и если проблема действительно в ней, [бегите делать отчет](https://github.com/bogachenko/fuckfuckadblock/issues/new?template=ru-RU.md). Если проблема не в Fuck Fuckadblock, а в какой-то другой подписке, то, пожалуйста, отключите свои фильтры по порядку. Вы отключили один фильтр, проверили, проблема не в этом? Пожалуйста, включите его и перейдите к другому фильтру и т.д.. Если вы обнаружите проблему, напишите об этом ее разработчикам, не мне.
 
 Всплывающие окнах с рекламой, все они решаемы, за исключением:
 * Раздражающих уведомлений/предупреждений в браузерах. Они не имеют отношения к рекламе, но, судя по реакции пользователей, их это волнует не меньше. Более подробную информацию вы можете прочитать [здесь](https://github.com/bogachenko/fuckfuckadblock/wiki/PUSH-API#%D0%A1%D1%82%D0%B0%D1%82%D1%8C%D1%8F-%D0%BD%D0%B0-%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%BC-%D1%8F%D0%B7%D1%8B%D0%BA%D0%B5).

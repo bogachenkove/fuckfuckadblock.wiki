@@ -38,6 +38,7 @@ _Read a detailed article on [unsupported sites](https://github.com/bogachenko/fu
 * Breaks GDPR window blocking lists and cookie-banners, for example `I don't care about cookies`, `EasyList Cookie List`.
 * Leaves blank spaces from blocked advertising.
 * Leaves unblockable ads.
+* Download buttons on some video-frames.
 
 **To avoid problems with the Fuck Fuckadblock**
 
@@ -111,6 +112,7 @@ _Прочтите подробную статью об [неподдержива
 * Ломает списки блокировки GDPR окон и cookie-баннеров, например `I don't care about cookies`, `EasyList Cookie List`.
 * Оставляет пустые места от заблокированной рекламы.
 * Оставляет не заблокированную рекламу.
+* Кнопки загрузки на некоторых видео-фреймах.
 
 **Чтобы избежать проблем с Fuck Fuckadblock**
 

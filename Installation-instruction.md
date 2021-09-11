@@ -28,7 +28,7 @@ _Congratulations on installing the Fuck Fuckadblock filter, you are great!_
 
 **AdGuard**
 
-'Method 1.`
+`Method 1.`
 
 In a couple of clicks you can install the filter using this link - [subscribe](https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/bogachenko/fuckfuckadblock/master/fuckfuckadblock.txt&title=Fuck%20Fuckadblock).
 

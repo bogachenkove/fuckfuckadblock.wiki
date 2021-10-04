@@ -1,6 +1,4 @@
-## Blacklisted sites
-
-###### By this concept, I mean sites that are constantly updated, and because I am too lazy (or too stupid, who can't figure out how to fix a particular site), some sites will not be added. If other people will be interested in developing this repository and help maintain updates for problematic sites, the sites below will be removed from this article, and the article itself will not be needed, but for now, sites below are not supported by this list.
+_By this concept, I mean sites that are constantly updated, and because I am too lazy (or too stupid, who can't figure out how to fix a particular site), some sites will not be added. If other people will be interested in developing this repository and help maintain updates for problematic sites, the sites below will be removed from this article, and the article itself will not be needed, but for now, sites below are not supported by this list._
 
 * `wp.pl`
 * `autokult.pl`

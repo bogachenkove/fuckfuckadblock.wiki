@@ -1,5 +1,3 @@
-## Push-notifications
-
 _You **cannot** block push APIs with Adblock. To remove them, you need to dig through the settings of your browsers._
 
 ### What are web push notifications?

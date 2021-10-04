@@ -1,4 +1,3 @@
-## Using the list
 _Use only one ad blocker in your browser!_
 
 **uBlock Origin**

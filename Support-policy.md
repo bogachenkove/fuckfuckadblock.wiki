@@ -1,5 +1,3 @@
-## Support policy
-
 _I have no prejudices, I will support all users as far as possible, but please, when making a report, adhere to the language standard, only Russian or English. I speak only these languages and I do not want to resort to an online translator to answer you. Please respect others._
 
 ### Report

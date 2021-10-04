@@ -1,5 +1,3 @@
-## URL-address scanners
-
 Before submitting the report, I would be grateful if you checked the links that you publish using antivirus software for potentially dangerous objects on the page.
 
 **Preferably on several resources at once and report problems found, here are a few of these resources.**

@@ -1,5 +1,3 @@
-## List of some extensions that break ad blockers
-
 Using NoScript, Ghostery, uMatrix, Kaspersky Anti-Banner, Canvas Fingerprint Defender, ScriptSafe, custom script manager extensions (for example, Greasemonkey, Violentmonkey, Tampermonkey) and other similar tools often cause many problems. This is due to the fact that they have never been tested for compatibility with extensions specifically designed to block ads. As a result, the functionality of resources that have nothing to do with advertising breaks down. For example, network queries are blocked, which activates advertising blocker detectors and activates alternative options for loading ads. And rules in filters, in my filters, designed to prevent this from happening become useless.
 
 **Please note that simultaneous use of several advertising blockers also leads to errors.**

@@ -5,12 +5,12 @@ _I have no prejudices, I will support all users as far as possible, but please, 
 If the page is missing something that was previously there, make sure that the problem occurred because of the Fuck Fuckadblock filter before creating the report. You should understand that the phrase "Disable an adblocker/antivirus/firewall and refresh the page" should be perceived by you as "take off your pants and stand in the doggie position", **never disable them**, at least on the main computer. It is better to use a virtual machine for testing, if this is not possible, then disable **only** the Fuck Fuckadblock subscription, while leaving the other subscriptions, and if the problem is really there, [run to make a report](https://github.com/bogachenko/fuckfuckadblock/issues/new?template=en-US.md). If the problem is not in the Fuck Fuckadblock, but in some other subscription, then please disable your filters in order. Did you disable one filter, checked, the problem is not in it? Please enable it and go to another filter, etc. If you find a problem, write about it to its developers, not me.
 
 Pop-ups with advertisements, they are all solvable, except for:
-* Annoying notifications/alerts in browsers. They are not related to advertising, but judging by the reaction of users, they are no less concerned. You can read more information [here](https://github.com/bogachenko/fuckfuckadblock/wiki/PUSH-API#article-in-english-language).
+* Annoying notifications/alerts in browsers. They are not related to advertising, but judging by the reaction of users, they are no less concerned. You can read more information [here](https://github.com/bogachenko/fuckfuckadblock/wiki/PUSH-API).
 * Independent (without your direct actions) opening sites with advertising. In this case, this behavior means that your computer is infected with a virus. My list in this case will not help you much, the only thing I can advise you is to check your computer for viruses (I recommend, AdwCleaner, Malwarebytes, ESET NOD32 or Dr. Web, install one of them). Please also pay attention to the plugins and extensions in your browser, you may find unknown add-ons, they may be advertising.
 
 #### Before sending a report
 
-_[Check links](https://github.com/bogachenko/fuckfuckadblock/wiki/Checking-links#article-in-english-language) using antivirus software and if you find potentially dangerous content on the page, indicate this in the report._
+_[Check links](https://github.com/bogachenko/fuckfuckadblock/wiki/Checking-links) using antivirus software and if you find potentially dangerous content on the page, indicate this in the report._
 
 * [Look](https://github.com/bogachenko/fuckfuckadblock/issues) maybe your issue is already solved.
 * Other help:

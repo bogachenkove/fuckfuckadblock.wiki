@@ -2,11 +2,11 @@
 
 Additional information about the project is documented here:
 
-* [About Fuck Fuckadblock](https://github.com/bogachenko/fuckfuckadblock/wiki/About-Fuck-Fuckadblock#article-in-english-language)
-* [Installation instruction](https://github.com/bogachenko/fuckfuckadblock/wiki/Installation-instruction#article-in-english-language)
-* [Mirror lists](https://github.com/bogachenko/fuckfuckadblock/wiki/Mirror-lists#article-in-english-language)
-* [Support policy](https://github.com/bogachenko/fuckfuckadblock/wiki/Support-policy#article-in-english-language)
-* [Unsupported sites](https://github.com/bogachenko/fuckfuckadblock/wiki/Unsupported-sites#article-in-english-language)
-* [Problematic extensions](https://github.com/bogachenko/fuckfuckadblock/wiki/Problematic-extensions#article-in-english-language)
+* [About Fuck Fuckadblock](https://github.com/bogachenko/fuckfuckadblock/wiki/About-Fuck-Fuckadblock)
+* [Installation instruction](https://github.com/bogachenko/fuckfuckadblock/wiki/Installation-instruction)
+* [Mirror lists](https://github.com/bogachenko/fuckfuckadblock/wiki/Mirror-lists)
+* [Support policy](https://github.com/bogachenko/fuckfuckadblock/wiki/Support-policy)
+* [Unsupported sites](https://github.com/bogachenko/fuckfuckadblock/wiki/Unsupported-sites)
+* [Problematic extensions](https://github.com/bogachenko/fuckfuckadblock/wiki/Problematic-extensions)
 
 [Fuck Fuckadblock](https://bogachenko.github.io/fuckfuckadblock/) this is the main site of the project.

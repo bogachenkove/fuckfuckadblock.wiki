@@ -66,4 +66,4 @@ It is not recommended to use Virtual Private Network (VPN) programs with AdGuard
 
 **Blocking by DNS and AdGuard**
 
-Using third-party DNS servers is fraught with problems with filtering Internet pages in general. Servers with DNS-level ad filtering make my list useless, since many advertising domains that allow you to bypass annoying notifications about blocked ads will be blocked and will not get into AdGuard for Windows/Mac/Android. I see only one way out, you have to refuse third-party DNS servers.
+Using third-party DNS servers is fraught with problems with sites/applications that may start to work incorrectly when filtering Internet pages in general. Servers with DNS-level ad filtering make my list useless, since many advertising domains that allow you to bypass annoying notifications about blocked ads will be blocked and will not get into AdGuard for Windows/Mac/Android. Avoid third-party DNS servers, or at least use non-filtering DNS servers such as Google or Cloudflare.

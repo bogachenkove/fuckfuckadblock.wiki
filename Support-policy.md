@@ -48,11 +48,11 @@ or
 
 ### Unsupported and semi-supported products
 
-**Adblock и Adblock Plus**
+**Adblock and Adblock Plus**
 
-These extensions have functional limitations. Most of the scriptlets that I use in this sheet are not provided for in the extensions in question, they will only appear there when the authors of these extensions write them, and until then, the Fuck Fuckadblock list is not supported for Adblock and Adblock Plus.
+These extensions have functional limitations. Most of the scriptlets that I use in this sheet are not provided for in the extensions in question, they will only appear there when the authors of these extensions write them, and until then, the Fuck Fuckadblock list is not supported for Adblock and Adblock Plus.<br>_Any forks created based on these two extensions will also not work with my list._
 
-**iOS и macOS**
+**iOS and macOS**
 
 Based on the fact that Apple operating systems are all castrated, and taking into account the constant reduction of user APIs and the refusal to add them, which will be necessary to block ads, full functionality on these operating systems is not guaranteed. At the moment, ad blocking in iOS and macOS is carried out at the most primitive level. Only simple ads are removed, and complex modifiers in ad blocking programs are not provided for these operating systems. You can track the addition of the Blocking API [here](https://developer.apple.com/documentation/safariservices/safari_web_extensions/assessing_your_safari_web_extension_s_browser_compatibility), you will need `BlockingResponse` and `Blocking requests`.
 
@@ -60,10 +60,10 @@ Based on the fact that Apple operating systems are all castrated, and taking int
 
 This application does not and will not have scriptlets support, which means that Fuck Fuckadblock cannot work there.
 
-**VPN programs and Adguard**
+**VPN programs and AdGuard for Windows/Mac/Android**
 
-It is not recommended to use Virtual Private Network (VPN) programs with AdGuard for Windows/Android/Mac. Using such a bundle is usually not a good idea, because the VPN application makes requests encrypted, which means that the content is not filtered, which makes my list and other people's lists (for example, Easylist) useless. If you still want to use such the bundle, then install the [AdGuard AdBlocker extension](https://adguard.com/en/adguard-browser-extension/overview.html) in your browser (in normal mode without VPN, I recommend to pause AdGuard AdBlocker so that there are no conflicts with AdGuard for Windows/Android/Mac, but when you plan to use VPN, enable [AdGuard AdBlocker extension](https://adguard.com/en/adguard-browser-extension/overview.html)).
+It is not recommended to use Virtual Private Network (VPN) programs with AdGuard for Windows/Mac/Android. The use of such a software package is usually not a very good idea, because VPN applications encrypt network requests, and this in turn means that the content of internet pages will not be filtered. Any lists with filters will be useless when using the AdGuard program with VPN, but not with the AdGuard extension. If you still want to use such the bundle, then install the [AdGuard AdBlocker extension](https://adguard.com/en/adguard-browser-extension/overview.html) in your browser.<br>_In normal mode without VPN, I recommend to pause AdGuard AdBlocker so that there are no conflicts with AdGuard for Windows/Android/Mac, but when you plan to use VPN, enable [AdGuard AdBlocker extension](https://adguard.com/en/adguard-browser-extension/overview.html)._
 
-**Blocking by DNS and Adguard**
+**Blocking by DNS and AdGuard**
 
-Some domains can be blocked at the DNS level (which on some sites do not need to be blocked), in which case they will not get into AdGuard for Windows/Mac/Android. I recommend using the bundle from the [Adguard browser extension](https://adguard.com/en/adguard-browser-extension/overview.html) and AdGuard for Windows/Mac/Android when you use DNS blocking.
+Using third-party DNS servers is fraught with problems with filtering Internet pages in general. Servers with DNS-level ad filtering make my list useless, since many advertising domains that allow you to bypass annoying notifications about blocked ads will be blocked and will not get into AdGuard for Windows/Mac/Android. I see only one way out, you have to refuse third-party DNS servers.

@@ -58,7 +58,7 @@ This application does not and will not have scriptlets support, which means that
 
 **Brave Shields**
 
-Although this software has a similar syntax to the uBlock Origin extension, you will not be able to install the Fuck Fuckadblock filter list there. And the simultaneous use of uBlock Origin or Adguard with Brave Shields will cause compatibility problems (false positives will occur).
+Although this software has a similar syntax to the uBlock Origin extension, you will not be able to install the Fuck Fuckadblock filter list there and the simultaneous use of uBlock Origin or Adguard with Brave Shields will cause compatibility issues (false positives will occur).
 
 **iOS and macOS**
 

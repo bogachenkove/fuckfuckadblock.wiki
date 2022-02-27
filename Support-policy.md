@@ -52,13 +52,17 @@ or
 
 These extensions have functional limitations. Most of the scriptlets that I use in this sheet are not provided for in the extensions in question, they will only appear there when the authors of these extensions write them, and until then, the Fuck Fuckadblock list is not supported for Adblock and Adblock Plus.<br>_Any forks created based on these two extensions will also not work with my list._
 
-**iOS and macOS**
-
-Based on the fact that Apple operating systems are all castrated, and taking into account the constant reduction of user APIs and the refusal to add them, which will be necessary to block ads, full functionality on these operating systems is not guaranteed. At the moment, ad blocking in iOS and macOS is carried out at the most primitive level. Only simple ads are removed, and complex modifiers in ad blocking programs are not provided for these operating systems. You can track the addition of the Blocking API [here](https://developer.apple.com/documentation/safariservices/safari_web_extensions/assessing_your_safari_web_extension_s_browser_compatibility), you will need `BlockingResponse` and `Blocking requests`.
-
 **AdGuard Content Blocker**
 
 This application does not and will not have scriptlets support, which means that Fuck Fuckadblock cannot work there.
+
+**Brave Shields**
+
+Although this software has a similar syntax to the uBlock Origin extension, you will not be able to install the Fuck Fuckadblock filter list there. And the simultaneous use of uBlock Origin or Adguard with Brave Shields will cause compatibility problems (false positives will occur).
+
+**iOS and macOS**
+
+Based on the fact that Apple operating systems are all castrated, and taking into account the constant reduction of user APIs and the refusal to add them, which will be necessary to block ads, full functionality on these operating systems is not guaranteed. At the moment, ad blocking in iOS and macOS is carried out at the most primitive level. Only simple ads are removed, and complex modifiers in ad blocking programs are not provided for these operating systems. You can track the addition of the Blocking API [here](https://developer.apple.com/documentation/safariservices/safari_web_extensions/assessing_your_safari_web_extension_s_browser_compatibility), you will need `BlockingResponse` and `Blocking requests`.
 
 **VPN programs and AdGuard for Windows/Mac/Android**
 
@@ -66,4 +70,4 @@ It is not recommended to use Virtual Private Network (VPN) programs with AdGuard
 
 **Blocking by DNS with AdGuard for Windows/Mac/Android and uBlock Origin**
 
-Using third-party DNS servers is fraught with problems with sites/applications that may start to work incorrectly when filtering Internet pages in general. Servers with DNS-level ad filtering make my list useless, since many advertising domains that allow you to bypass annoying notifications about blocked ads will be blocked and will not get into AdGuard for Windows/Mac/Android or uBlock Origin. Avoid third-party DNS servers, or at least use non-filtering DNS servers such as Google or Cloudflare.
+Using third-party DNS servers is fraught with problems with sites/applications that may start to work incorrectly when filtering Internet pages in general. Servers with DNS-level ad filtering make my list useless, since many advertising domains that allow you to bypass annoying notifications about blocked ads will be blocked and will not get into AdGuard for Windows/Mac/Android or uBlock Origin. Avoid third-party DNS servers, or at least use non-filtering DNS servers such as [Google](https://kb.adguard.com/en/general/dns-providers#google-dns) or [Cloudflare](https://kb.adguard.com/en/general/dns-providers#cloudflare-dns).

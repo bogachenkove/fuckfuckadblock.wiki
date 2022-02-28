@@ -1,4 +1,4 @@
-_I know that the list is used by people from different parts of the world who have different languages, I will support all users as much as possible, but please adhere to the language standard, only English, when compiling the report. Please respect other people._
+_I know that the list is used by people from different parts of the world who have different languages, I will support all users as much as possible, but please adhere to the language standard, only English, when compiling the report.<br>Please respect other people._
 
 ### Report
 
@@ -6,7 +6,7 @@ Breaking is not uncommon, and if something is missing on the page, something tha
 
 Pop-ups with advertisements, they are all solvable, except for:
 * Annoying notifications/alerts in browsers. They are not related to advertising, but judging by the reaction of users, they are no less concerned. You can read more information [here](https://github.com/bogachenko/fuckfuckadblock/wiki/PUSH-API).
-* Independent (without your direct actions) opening sites with advertising. In this case, this behavior means that your computer is infected with a virus. My list in this case will not help you much, the only thing I can advise you is to check your computer for viruses (I recommend, AdwCleaner, Malwarebytes, ESET NOD32 or Dr. Web, install one of them). Please also pay attention to the plugins and extensions in your browser, you may find unknown add-ons, they may be advertising.
+* Independent (without your direct actions) opening sites with advertising. In this case, this behavior means that your computer is infected with a virus. My list in this case will not help you much, the only thing I can advise you is to check your computer for viruses (I recommend, [ESET NOD32](https://www.eset.com/) or [Dr. Web](https://www.drweb.com/), install one of them). Please also pay attention to the plugins and extensions in your browser, you may find unknown add-ons, they may be advertising. And since we are talking about antiviruses, you can also [check the link](https://github.com/bogachenko/fuckfuckadblock/wiki/Checking-links) using online services.
 
 Anti-adblock scripts can also be bypassed, but some people mistakenly perceive paid content (paywall) as an anti-adblock. They are similar, with one difference, if the site has paid content, then the content on the site (you won't believe it) is paid, and it's not always possible to bypass this and I can't help you with this, although you can try to find a solution [here](https://github.com/search?q=bypass-paywalls&type=repositories). 
 
@@ -43,10 +43,7 @@ _Read a detailed article on [unsupported sites](https://github.com/bogachenko/fu
 **To avoid problems with the Fuck Fuckadblock**
 
 1. Unsubscribe from the Fuck Fuckadblock.
-2. Find the best solution to your problems with anti-adblock/pop-up windows on `https://adblockplus.org/en/subscriptions/`, `https://github.com/`, `https://gitlab.com/` or `https://filterlists.com/`, for example.
-
-or
-
+2. Find the best solution to your problems with anti-adblock/pop-up windows on `https://adblockplus.org/en/subscriptions/`, `https://github.com/`, `https://gitlab.com/` or `https://filterlists.com/`, for example.<br>or<br>
 1. Open the request logger and manually block a domain with ads, most often from Google, for a specific domain.
 2. Use the eyedropper to block empty space from ads, cookie-banners, GDPR windows and social media networks.
 

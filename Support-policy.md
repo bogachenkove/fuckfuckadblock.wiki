@@ -20,9 +20,11 @@ _[Check links](https://github.com/bogachenko/fuckfuckadblock/wiki/Checking-links
    * Check if you are subscribed to the Fuck Fuckadblock.
    * Check if the Fuck Fuckadblock list is enabled.
    * Try updating or re-subscribing to the Fuck Fuckadblock list.
+   * Restore the default settings in your adblocker (by making a backup), [subscribe to this list again](https://github.com/bogachenko/fuckfuckadblock/wiki/Installation-instruction) and try to reproduce the issue now.
    * [Disable all extensions](https://github.com/bogachenko/fuckfuckadblock/wiki/Problematic-extensions) except your an adblocker.
-   * Check if your JavaScript is enabled, [test it](http://activatejavascript.org/).
-   * Try this list in a different browser.
+   * Try to reproduce the issue in another browser (and do all the above steps there).
+   * Check the [hosts.txt file](https://en.wikipedia.org/wiki/Hosts_(file)), it should be pristine, if it is not, return the default values.
+   * If you are using a third-party DNS, try to reproduce the issue with your default DNS.
 
 ### Unsupported sites
 

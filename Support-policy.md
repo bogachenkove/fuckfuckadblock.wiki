@@ -2,7 +2,7 @@ _I know that the list is used by people from different parts of the world who ha
 
 ### Report
 
-Breaking is not uncommon, and if something is missing on the page, something that was there before, make sure the problem is caused by the Fuck Fuckadblock before reporting it. You should understand that the phrase "Disable an adblocker/antivirus/firewall and refresh the page" should be perceived by you as "take off your pants and stand in the doggie style position", **never disable them**, at least on the main computer. It is better to use a virtual machine for testing, if this is not possible, then disable **only** the Fuck Fuckadblock subscription, while leaving the other subscriptions, and if a problem is really there, then go make a report. If the problem is not in the Fuck Fuckadblock, but in some other subscription, then please disable your filters in order. Did you disable one filter, check it, there's no problem? Please enable it and go to another filter, etc. If you find a problematic filter list, write it to developers about it, not to me. But sometimes there are [minor breakages](https://github.com/bogachenko/fuckfuckadblock/wiki/Support-policy#known-issues) on the site that occur when using my list, which I'm not going to fix.
+Breaking is not uncommon, and if something is missing on the page, something that was there before, make sure the problem is caused by the Fuck Fuckadblock before reporting it. You should understand that the phrase "Disable an adblocker/antivirus/firewall and refresh the page" should be perceived by you as "take off your pants and stand in the doggie style position", **never disable them**, at least on the main computer. It is better to use a virtual machine for testing, if this is not possible, then disable **only** the Fuck Fuckadblock subscription, while leaving the other subscriptions, and if a problem is really there, then go make a report. If the problem is not in the Fuck Fuckadblock, but in some other subscription, then please disable your filters in order. Did you disable one filter, check it, there's no problem? Please enable it and go to another filter, etc. If you find a problematic filter, write it to developers about it, not to me. But sometimes there are [minor breakages](https://github.com/bogachenko/fuckfuckadblock/wiki/Support-policy#known-issues) on the site that occur when using my list, which I'm not going to fix.
 
 Pop-ups with advertisements, they are all solvable, except for:
 * Annoying notifications/alerts in browsers. They are not related to advertising, but judging by the reaction of users, they are no less concerned. You can read more information [here](https://github.com/bogachenko/fuckfuckadblock/wiki/PUSH-API).
@@ -10,7 +10,7 @@ Pop-ups with advertisements, they are all solvable, except for:
 
 Anti-adblock scripts can also be bypassed, but some people mistakenly perceive paid content (paywall) as an anti-adblock. They are similar, with one difference, if the site has paid content, then the content on the site (you won't believe it) is paid, and it's not always possible to bypass this and I can't help you with this, although you can try to find a solution [here](https://github.com/search?q=bypass-paywalls&type=repositories). 
 
-#### Before sending a report
+### Before sending a report
 
 * [Look](https://github.com/bogachenko/fuckfuckadblock/issues) maybe your issue is already solved.
 * Other help:
@@ -49,26 +49,26 @@ _Read a detailed article on [unsupported sites](https://github.com/bogachenko/fu
 
 ### Unsupported and semi-supported products
 
-**Adblock and Adblock Plus**
+#### **Adblock and Adblock Plus**
 
 These extensions have functional limitations. Most of the scriptlets that I use in this sheet are not provided for in the extensions in question, they will only appear there when the authors of these extensions write them, and until then, the Fuck Fuckadblock list is not supported for Adblock and Adblock Plus.<br>_Any forks created based on these two extensions will also not work with my list._
 
-**AdGuard Content Blocker**
+#### **AdGuard Content Blocker**
 
 This application does not and will not have scriptlets support, which means that Fuck Fuckadblock cannot work there.
 
-**Brave Shields**
+#### **Brave Shields**
 
 Although this software has a similar syntax to the uBlock Origin extension, you will not be able to install the Fuck Fuckadblock filter list there and the simultaneous use of uBlock Origin or Adguard with Brave Shields will cause compatibility issues (false positives will occur).
 
-**iOS and macOS**
+#### **iOS and macOS**
 
 Based on the fact that Apple operating systems are all castrated, and taking into account the constant reduction of user APIs and the refusal to add them, which will be necessary to block ads, full functionality on these operating systems is not guaranteed. At the moment, ad blocking in iOS and macOS is carried out at the most primitive level. Only simple ads are removed, and complex modifiers in ad blocking programs are not provided for these operating systems. You can track the addition of the Blocking API [here](https://developer.apple.com/documentation/safariservices/safari_web_extensions/assessing_your_safari_web_extension_s_browser_compatibility), you will need `BlockingResponse` and `Blocking requests`.
 
-**VPN programs and AdGuard for Windows/Mac/Android**
+#### **VPN programs and AdGuard for Windows/Mac/Android**
 
 It is not recommended to use Virtual Private Network (VPN) programs with AdGuard for Windows/Mac/Android. The use of such a software package is usually not a very good idea, because VPN applications encrypt network requests, and this in turn means that the content of internet pages will not be filtered. Any lists with filters will be useless when using the AdGuard program with VPN, but not with the AdGuard extension. If you still want to use such the bundle, then install the [AdGuard AdBlocker extension](https://adguard.com/en/adguard-browser-extension/overview.html) in your browser.<br>_In normal mode without VPN, I recommend to pause AdGuard AdBlocker so that there are no conflicts with AdGuard for Windows/Android/Mac, but when you plan to use VPN, enable [AdGuard AdBlocker extension](https://adguard.com/en/adguard-browser-extension/overview.html)._
 
-**Blocking by DNS with AdGuard for Windows/Mac/Android and uBlock Origin**
+#### **Blocking by DNS with AdGuard for Windows/Mac/Android and uBlock Origin**
 
 Using third-party DNS servers is fraught with problems with sites/applications that may start to work incorrectly when filtering Internet pages in general. Servers with DNS-level ad filtering make my list useless, since many advertising domains that allow you to bypass annoying notifications about blocked ads will be blocked and will not get into AdGuard for Windows/Mac/Android or uBlock Origin. Avoid third-party DNS servers, or at least use non-filtering DNS servers such as [Google](https://kb.adguard.com/en/general/dns-providers#google-dns) or [Cloudflare](https://kb.adguard.com/en/general/dns-providers#cloudflare-dns).

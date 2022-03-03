@@ -12,8 +12,6 @@ Anti-adblock scripts can also be bypassed, but some people mistakenly perceive p
 
 #### Before sending a report
 
-_[Check links](https://github.com/bogachenko/fuckfuckadblock/wiki/Checking-links) using antivirus software and if you find potentially dangerous content on the page, indicate this in the report._
-
 * [Look](https://github.com/bogachenko/fuckfuckadblock/issues) maybe your issue is already solved.
 * Other help:
    * Check if you only have one adblocker enabled.
@@ -25,6 +23,8 @@ _[Check links](https://github.com/bogachenko/fuckfuckadblock/wiki/Checking-links
    * Try to reproduce the issue in another browser (and do all the above steps there).
    * Check the [hosts.txt file](https://en.wikipedia.org/wiki/Hosts_(file)), it should be pristine, if it is not, return the default values.
    * If you are using a third-party DNS, try to reproduce the issue with your default DNS.
+
+_I would also be grateful if you [checked the links](https://github.com/bogachenko/fuckfuckadblock/wiki/Checking-links) that you publish using online antivirus software and if you find potentially dangerous content on the page, inform about it in the report._
 
 ### Unsupported sites
 

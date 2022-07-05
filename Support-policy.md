@@ -67,7 +67,7 @@ Based on the fact that Apple operating systems are all castrated, and taking int
 
 ### **VPN programs and AdGuard for Windows/Mac/Android**
 
-It is not recommended to use Virtual Private Network (VPN) programs with AdGuard for Windows/Mac/Android. The use of such a software package is usually not a very good idea, because VPN applications encrypt network requests, and this in turn means that the content of internet pages will not be filtered. Any lists with filters will be useless when using the AdGuard program with VPN, but not with the AdGuard extension. If you still want to use such the bundle, then install the [AdGuard AdBlocker extension](https://adguard.com/en/adguard-browser-extension/overview.html) in your browser.<br>_In normal mode without VPN, I recommend to pause AdGuard AdBlocker so that there are no conflicts with AdGuard for Windows/Android/Mac, but when you plan to use VPN, enable [AdGuard AdBlocker extension](https://adguard.com/en/adguard-browser-extension/overview.html)._
+It is not recommended to use Virtual Private Network (VPN) programs with AdGuard for Windows/Mac/Android. The use of such a software package is usually not a very good idea, because VPN applications encrypt network requests, and this in turn means that the content of internet pages will not be filtered. Any lists with filters will be useless when using the AdGuard program with VPN, but not with the AdGuard extension. If you still want to use such the bundle, then install the [AdGuard AdBlocker extension](https://adguard.com/en/adguard-browser-extension/overview.html) in your browser.
 
 ### **Blocking by DNS with AdGuard for Windows/Mac/Android and uBlock Origin**
 

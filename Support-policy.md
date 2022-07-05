@@ -40,7 +40,7 @@ _Read a detailed article on [unsupported sites](https://github.com/bogachenko/fu
 * Leaves unblockable ads.
 * Download buttons on some video-frames.
 
-**To avoid problems with the Fuck Fuckadblock**
+#### **To avoid problems with the Fuck Fuckadblock**
 
 1. Unsubscribe from the Fuck Fuckadblock.
 2. Find the best solution to your problems with anti-adblock/pop-up windows on `https://adblockplus.org/en/subscriptions/`, `https://github.com/`, `https://gitlab.com/` or `https://filterlists.com/`, for example.<br>or<br>
@@ -65,12 +65,12 @@ Although this software has a similar syntax to the uBlock Origin extension, you 
 
 Based on the fact that Apple operating systems are all castrated, and taking into account the constant reduction of user APIs and the refusal to add them, which will be necessary to block ads, full functionality on these operating systems is not guaranteed. At the moment, ad blocking in iOS and macOS is carried out at the most primitive level. Only simple ads are removed, and complex modifiers in ad blocking programs are not provided for these operating systems. You can track the addition of the Blocking API [here](https://developer.apple.com/documentation/safariservices/safari_web_extensions/assessing_your_safari_web_extension_s_browser_compatibility), you will need `BlockingResponse` and `Blocking requests`.
 
-#### **VPN programs and AdGuard for Windows/Mac/Android**
+### **VPN programs and AdGuard for Windows/Mac/Android**
 
 It is not recommended to use Virtual Private Network (VPN) programs with AdGuard for Windows/Mac/Android. The use of such a software package is usually not a very good idea, because VPN applications encrypt network requests, and this in turn means that the content of internet pages will not be filtered. Any lists with filters will be useless when using the AdGuard program with VPN, but not with the AdGuard extension. If you still want to use such the bundle, then install the [AdGuard AdBlocker extension](https://adguard.com/en/adguard-browser-extension/overview.html) in your browser.<br>_In normal mode without VPN, I recommend to pause AdGuard AdBlocker so that there are no conflicts with AdGuard for Windows/Android/Mac, but when you plan to use VPN, enable [AdGuard AdBlocker extension](https://adguard.com/en/adguard-browser-extension/overview.html)._
 
-#### **Blocking by DNS with AdGuard for Windows/Mac/Android and uBlock Origin**
+### **Blocking by DNS with AdGuard for Windows/Mac/Android and uBlock Origin**
 
-The use of third-party DNS servers is fraught with problems with sites/applications that can begin to work incorrectly when filtering Internet pages in general. Avoid using third-party DNS servers, for a number of reasons:
-* Servers with DNS-level ad filtering make my list useless, since many advertising domains that allow you to bypass annoying notifications about blocked ads will be blocked and will not get into AdGuard for Windows/Mac/Android or the uBlock Origin browser extension.
-* Switching the automatic DNS received from your Internet provider to third-party DNS resolvers, even to non-filtering ones, for example from [Google](https://kb.adguard.com/en/general/dns-providers#google-dns) or from [Cloudflare](https://kb.adguard.com/en/general/dns-providers#cloudflare-dns), can have an extremely negative impact on your work on the Internet. Yes, you can do this in specific cases to get a certain effect in certain conditions, but in most cases the cache of this server is important. And the DNS server closest to you is the DNS server provided by your Internet provider. In other words, you will slow down your Internet connection by yourself.
+The use of third-party DNS servers is fraught with problems with sites/applications that can begin to work incorrectly when filtering Internet pages in general. Avoid using third-party DNS servers, servers with DNS-level ad filtering make my list useless, since many advertising domains that allow me to bypass annoying notifications about blocked ads will be blocked by you and will not get into AdGuard for Windows/Mac/Android or the uBlock Origin browser extension.
+
+In addition, switching the automatic DNS received from your Internet provider to third-party DNS resolvers, even to non-filtering ones, for example from [Google](https://kb.adguard.com/en/general/dns-providers#google-dns) or from [Cloudflare](https://kb.adguard.com/en/general/dns-providers#cloudflare-dns), can have an extremely negative impact on your work on the Internet. Yes, you can do this in specific cases to get a certain effect in certain conditions, but in most cases the cache of this server is important. And the DNS server closest to you is the DNS server provided by your Internet provider. In other words, you will slow down your Internet connection yourself, but you will hide from your provider the name of the sites you are trying to go to, but the IP addresses of these sites will not be hidden, he will see exactly where the connection is going.

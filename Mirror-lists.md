@@ -2,3 +2,10 @@ CDN (Content Delivery Network) is a geographically distributed network infrastru
 
 1. `https://raw.githack.com/bogachenko/fuckfuckadblock/master/fuckfuckadblock.txt`
 2. `https://cdn.statically.io/gh/bogachenko/fuckfuckadblock/master/fuckfuckadblock.txt`
+3. `https://cdn.jsdelivr.net/gh/bogachenko/fuckfuckadblock/fuckfuckadblock.txt`
+
+and
+
+1. `https://raw.githack.com/bogachenko/fuckfuckadblock/master/fuckfuckadblock-mining.txt`
+2. `https://cdn.statically.io/gh/bogachenko/fuckfuckadblock/master/fuckfuckadblock-mining.txt`
+3. `https://cdn.jsdelivr.net/gh/bogachenko/fuckfuckadblock/fuckfuckadblock-mining.txt`

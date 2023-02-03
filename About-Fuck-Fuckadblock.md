@@ -1,4 +1,4 @@
-Filters for blocking pop-ups and anti-adblock bypass.
+Filters for blocking mining, pop-ups and anti-adblock bypass.
 
 In this repository, filters are created for AdGuard and uBlock Origin. Each filter is a set of rules in text format, it is not a separate extension, it is a plain text file that will be used by applications and programs to filter content. The rules in these lists are designed to filter pop-ups and bypass adblock protection.
 

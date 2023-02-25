@@ -14,7 +14,7 @@ _Congratulations on installing the Fuck Fuckadblock filter, you are great!_
 
 `Method 2.`
 
-The direct link to the filter looks like this
+The direct link to the filter looks like this (you can also use [CDN links](https://github.com/bogachenko/fuckfuckadblock/wiki/Mirror-lists))
 ```
 https://raw.githubusercontent.com/bogachenko/fuckfuckadblock/master/fuckfuckadblock.txt
 ```
@@ -43,7 +43,7 @@ _Congratulations on installing the Fuck Fuckadblock filter, you are great!_
 
 `Method 2.`
 
-The direct link to the filter looks like this
+The direct link to the filter looks like this (you can also use [CDN links](https://github.com/bogachenko/fuckfuckadblock/wiki/Mirror-lists))
 ```
 https://raw.githubusercontent.com/bogachenko/fuckfuckadblock/master/fuckfuckadblock.txt
 ```

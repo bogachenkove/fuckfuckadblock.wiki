@@ -24,7 +24,8 @@ Anti-adblock scripts can also be bypassed, but some people mistakenly perceive p
    * Check the [hosts.txt file](https://en.wikipedia.org/wiki/Hosts_(file)), it should be pristine, if it is not, return the default values.
    * If you're using DNS-level ad blocking ([it is forbidden](https://github.com/bogachenko/fuckfuckadblock/wiki/Support-policy/_edit#blocking-by-dns-with-adguard-for-windowsmacandroid-and-ublock-origin)!), try reproducing the issue with your default DNS and/or non-ad-filtering DNS.
 
-_I would also be grateful if you [checked the links](https://github.com/bogachenko/fuckfuckadblock/wiki/Checking-links) that you publish using online antivirus software and if you find potentially dangerous content on the page, inform about it in the report._
+If you have done all of the above and your problem remains, then make a report about your problematic site.<br>
+_I would also be grateful if you [checked the links](https://github.com/bogachenko/fuckfuckadblock/wiki/Checking-links) that you publish using online antivirus software and if you find potentially dangerous content on the page, inform about it in the report. Also, **please do not upload any images/screenshots to your report and in the comments to your report**. When making out your problem, use only words, if necessary, I myself will ask you about recording a video/taking a screenshot._
 
 ### Unsupported sites
 

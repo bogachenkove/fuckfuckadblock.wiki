@@ -1,4 +1,4 @@
-_I know that the list is used by people from different parts of the world who have different languages, I will support all users as much as possible, but please adhere to the language standard, only English, when compiling the report.<br>Please respect other people._
+_I know that the list is used by people from different parts of the world who speak different languages, I will support all users as much as possible, but please adhere to the language standard when compiling the report - try to write in English.<br>Please respect other people._
 
 ### Report
 

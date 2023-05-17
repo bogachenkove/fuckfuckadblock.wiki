@@ -2,10 +2,12 @@ CDN (Content Delivery Network) is a geographically distributed network infrastru
 
 1. `https://raw.githack.com/bogachenko/fuckfuckadblock/master/fuckfuckadblock.txt`
 2. `https://cdn.statically.io/gh/bogachenko/fuckfuckadblock/master/fuckfuckadblock.txt`
-3. `https://cdn.jsdelivr.net/gh/bogachenko/fuckfuckadblock/fuckfuckadblock.txt`
+3. `https://cdn.jsdelivr.net/gh/bogachenko/fuckfuckadblock@master/fuckfuckadblock.txt`
 
 and
 
 1. `https://raw.githack.com/bogachenko/fuckfuckadblock/master/fuckfuckadblock-mining.txt`
 2. `https://cdn.statically.io/gh/bogachenko/fuckfuckadblock/master/fuckfuckadblock-mining.txt`
-3. `https://cdn.jsdelivr.net/gh/bogachenko/fuckfuckadblock/fuckfuckadblock-mining.txt`
+3. `https://cdn.jsdelivr.net/gh/bogachenko/fuckfuckadblock@master/fuckfuckadblock-mining.txt`
+
+_Currently, there may be difficulties between my list and the uBlock Origin extension, please read the problem [here](https://github.com/bogachenko/fuckfuckadblock/issues/423)_

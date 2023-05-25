@@ -45,3 +45,4 @@ _By this concept, I mean sites that are constantly updated, and because I am too
 * `aternos.org`
 * `twitch.tv`
 * `memoryhackers.org`
+* `release-apk.com`

@@ -46,3 +46,4 @@ _By this concept, I mean sites that are constantly updated, and because I am too
 * `twitch.tv`
 * `memoryhackers.org`
 * `release-apk.com`
+* `youtube.com`

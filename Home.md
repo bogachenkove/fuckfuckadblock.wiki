@@ -8,5 +8,6 @@ Additional information about the project is documented here:
 * [Support policy](https://github.com/bogachenko/fuckfuckadblock/wiki/Support-policy)
 * [Unsupported sites](https://github.com/bogachenko/fuckfuckadblock/wiki/Unsupported-sites)
 * [Problematic extensions](https://github.com/bogachenko/fuckfuckadblock/wiki/Problematic-extensions)
+* [Donate](https://github.com/bogachenko/fuckfuckadblock/wiki/Donate)
 
 [Fuck Fuckadblock](https://bogachenko.github.io/fuckfuckadblock/) this is the main site of the project.

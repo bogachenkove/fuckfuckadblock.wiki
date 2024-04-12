@@ -1,4 +1,4 @@
-Making a donation is an act of generosity. Your support, however modest it might be, is necessary. Be it because you love or enjoy [Fuck Fuckadblock](https://github.com/bogachenko/fuckfuckadblock/wiki/About-Fuck-Fuckadblock).<br>Your donations help to continue to support and improve this project!
+Donating is an act of generosity. Your support, however modest it might be, is necessary and you can provide it, because you love the [Fuck Fuckadblock](https://github.com/bogachenko/fuckfuckadblock/wiki/About-Fuck-Fuckadblock) project and enjoy it. Your donations help to continue to support and improve this project!
 
 **_Project support using fiat currencies:_**<br>
 YooMoney - `https://yoomoney.ru/to/410011907050494`<br>

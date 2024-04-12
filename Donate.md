@@ -2,6 +2,7 @@ Making a donation is an act of generosity. Your support, however modest it might
 
 YooMoney - `https://yoomoney.ru/to/410011907050494`<br>
 Tinkoff - `https://www.tinkoff.ru/rm/bogachenko.vyacheslav5/WR2ih86515`<br>
-USDT (trc20) - `TUVQ65qJyknPjo8m2UcZCxroWLu3upTCvT`<br>
-BTC (segwit) - `bc1q89mpf9q9th7xkuwwucr7r3q67ph8tujc5pg3nl`<br>
-LTH (lth) - `ltc1qsg53w0qj0nw4ta668lcx07ppf9q26arpckeypa`<br>
+Binance - `559536287`<br>
+Bybit - `146719945`<br>
+Bitget - `9867520778`<br>
+Payeer - `P1102676564`

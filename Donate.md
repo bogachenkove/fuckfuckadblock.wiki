@@ -1,8 +1,5 @@
 Donating is an act of generosity. Your support, however modest it might be, is necessary and you can provide it, because you love the [Fuck Fuckadblock](https://github.com/bogachenko/fuckfuckadblock/wiki/About-Fuck-Fuckadblock) project and enjoy it. Your donations help to continue to support and improve this project!
 
-**_Project support using fiat currencies:_**<br>
-YooMoney - `410011907050494`<br>
-
 **_Project support using crypto coins:_**<br>
 Bitcoin (BTC) - `3JfwK6ULJ1xY8xjpu6uzpBKLm4ghkdSBzG`<br>
 Ethereum (ETH) - `0xb08eE5bC90C2fCAFE453b7d536f158215Cca979A`<br>

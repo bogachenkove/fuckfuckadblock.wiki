@@ -2,12 +2,14 @@ Donating is an act of generosity. Your support, however modest it might be, is n
 
 **_Project support using crypto coins:_**<br>
 Bitcoin (BTC) - `3JfwK6ULJ1xY8xjpu6uzpBKLm4ghkdSBzG`<br>
+Bitcoin Cash (BCH) - `1hE3asiyEzVoMPQifKq8c34yAgVE1BquX`<br>
 Ethereum (ETH) - `0xb08eE5bC90C2fCAFE453b7d536f158215Cca979A`<br>
+Ethereum Classic (ETC) - `0x908E4623Ba8a0518F2CCAb9b4123B336AE4e0078`<br>
 Tron (TRX) - `THXmTuAbnMrUWFXPJn92YkWbEzjBDGAEXZ`<br>
-Binance Smart Chain (ВNB) - `0xb08eE5bC90C2fCAFE453b7d536f158215Cca979A`<br>
-Dogecoin (DOGE) - `DFuMmJb8DstHZQpqaCtQaeW5D6CVZHvqFa`<br>
+Binance Coin (BNB) - `0xb08eE5bC90C2fCAFE453b7d536f158215Cca979A`<br>
 Toncoin (TON) - `UQDohNKO4GJj4VGDNwK2GYXtnvWbwgiECYB6V6aijfS2RY28`<br>
-Litecoin (LTC) - `ltc1qee4g9e7r7zx6uzz788aylqq82g49wvy6lj77h2`<br>
+Dogecoin (DOGE) - `DFuMmJb8DstHZQpqaCtQaeW5D6CVZHvqFa`<br>
+Litecoin (LTC) - `LfW2NSBZ3UwG7Sm9MWKLjEdVt45XVZ1je2`<br>
 Ripple (XRP) - `rUPys7DwSu9BPSKJNcX9NknjrMHiD6KZmL`<br>
 _To donate Tether (USDT) coins, you can use addresses for ETH, TRX or BSC, depending on the network you choose, or use the services of crypto exchanges._<br>
 

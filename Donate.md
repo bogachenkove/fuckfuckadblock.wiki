@@ -8,10 +8,11 @@ Binance Coin (BNB) - `0xb08eE5bC90C2fCAFE453b7d536f158215Cca979A`<br>
 Dogecoin (DOGE) - `DFuMmJb8DstHZQpqaCtQaeW5D6CVZHvqFa`<br>
 Litecoin (LTC) - `LfW2NSBZ3UwG7Sm9MWKLjEdVt45XVZ1je2`<br>
 Binance Coin (BNB) you can use addresses for ETH or use the services of crypto exchanges.<br>
-Tether (USDT) coins or USD Coin (USDC), you can use addresses for ETH, TRX or BNB, depending on the network you choose, or use the services of crypto exchanges.
+Tether (USDT) coin or USD Coin (USDC), you can use addresses for ETH, TRX or BNB, depending on the network you choose, or use the services of crypto exchanges.
 
 **_Project support using crypto exchanges:_**<br>
-Binance - `559536287`<br>
 Bybit - `146719945`<br>
+Binance - `559536287`<br>
 Bitget - `9867520778`<br>
+OKX - `573214292812853339`<br>
 Payeer - `P1102676564`

@@ -7,8 +7,8 @@ Tron (TRX) - `THXmTuAbnMrUWFXPJn92YkWbEzjBDGAEXZ`<br>
 Binance Coin (BNB) - `0xb08eE5bC90C2fCAFE453b7d536f158215Cca979A`<br>
 Dogecoin (DOGE) - `DFuMmJb8DstHZQpqaCtQaeW5D6CVZHvqFa`<br>
 Litecoin (LTC) - `LfW2NSBZ3UwG7Sm9MWKLjEdVt45XVZ1je2`<br>
-Tether (USDT) coins or USD Coin (USDC), you can use addresses for ETH or TRX, depending on the network you choose, or use the services of crypto exchanges.<br>
-Binance Coin (BNB) you can use addresses for ETH or use the services of crypto exchanges.
+Binance Coin (BNB) you can use addresses for ETH or use the services of crypto exchanges.<br>
+Tether (USDT) coins or USD Coin (USDC), you can use addresses for ETH, TRX or BNB, depending on the network you choose, or use the services of crypto exchanges.
 
 **_Project support using crypto exchanges:_**<br>
 Binance - `559536287`<br>

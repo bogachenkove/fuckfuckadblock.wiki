@@ -7,7 +7,7 @@ Tron (TRX) - `THXmTuAbnMrUWFXPJn92YkWbEzjBDGAEXZ`<br>
 Dogecoin (DOGE) - `DFuMmJb8DstHZQpqaCtQaeW5D6CVZHvqFa`<br>
 Litecoin (LTC) - `LfW2NSBZ3UwG7Sm9MWKLjEdVt45XVZ1je2`<br>
 Binance Coin (BNB) uses the ETH address.<br>
-Tether (USDT) or USD Coin (USDC) uses ETH, TRX or BNB addresses, depending on the type of chain chosen.
+Tether (USDT) or USD Coin (USDC) uses ETH or TRX addresses, depending on the type of chain chosen.
 
 **_Project support using crypto exchanges:_**<br>
 Bybit - `146719945`<br>

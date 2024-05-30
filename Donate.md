@@ -4,10 +4,11 @@ Donating is an act of generosity. Your support, however modest it might be, is n
 Bitcoin (BTC) - `3JfwK6ULJ1xY8xjpu6uzpBKLm4ghkdSBzG`<br>
 Ethereum (ETH) - `0xb08eE5bC90C2fCAFE453b7d536f158215Cca979A`<br>
 Tron (TRX) - `THXmTuAbnMrUWFXPJn92YkWbEzjBDGAEXZ`<br>
+Toncoin (TON) - `UQDohNKO4GJj4VGDNwK2GYXtnvWbwgiECYB6V6aijfS2RY28`<br>
 Dogecoin (DOGE) - `DFuMmJb8DstHZQpqaCtQaeW5D6CVZHvqFa`<br>
 Litecoin (LTC) - `LfW2NSBZ3UwG7Sm9MWKLjEdVt45XVZ1je2`<br>
 Binance Coin (BNB) uses the ETH address.<br>
-Tether (USDT) or USD Coin (USDC) uses ETH or TRX addresses, depending on the type of chain chosen.
+Tether (USDT) or USD Coin (USDC) uses ETH, TRX or TON addresses, depending on the type of chain chosen.
 
 **_Project support using crypto exchanges:_**<br>
 Bybit - `146719945`<br>

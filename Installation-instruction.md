@@ -2,7 +2,7 @@ _Use only one ad blocker in your browser!_
 
 **uBlock Origin**
 
->Due to [the blocking](https://github.com/uBlockOrigin/uAssets/commit/c5d77a625c7c130d665110ba0672d7007dbda6dc) of Fuck Fuckadblock by the developer of uBlock Origin — [@gorhill](https://github.com/gorhill), recommend reading [this article](https://github.com/bogachenko/fuckfuckadblock/wiki/Banlist-abuse) before installing the list of rules.
+>Due to [the blocking](https://github.com/uBlockOrigin/uAssets/commit/c5d77a625c7c130d665110ba0672d7007dbda6dc) of Fuck Fuckadblock by the developer of uBlock Origin — [@gorhill](https://github.com/gorhill), recommend reading [this article](https://github.com/bogachenko/fuckfuckadblock/issues/423) before installing the list of rules.
 
 `Method 1.`
 

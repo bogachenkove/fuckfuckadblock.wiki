@@ -1,24 +1,20 @@
 Donating is an act of generosity. Your support, however modest it might be, is necessary and you can provide it, because you love the [Fuck Fuckadblock](https://github.com/bogachenko/fuckfuckadblock/wiki/About-Fuck-Fuckadblock) project and enjoy it. Your donations help to continue to support and improve this project!
 
-**_Project support using crypto coins:_**<br>
-Bitcoin (BTC) - `1PvKpxpGRiw83afJi2kWFUXwSdxpFXLUW9`<br>
-Bitcoin Cash (BCH) - `1hE3asiyEzVoMPQifKq8c34yAgVE1BquX`<br>
-Ethereum (ETH) - `0xb08eE5bC90C2fCAFE453b7d536f158215Cca979A`<br>
-Ethereum Classic (ETC) - `0x908E4623Ba8a0518F2CCAb9b4123B336AE4e0078`<br>
-Tron (TRX) - `THXmTuAbnMrUWFXPJn92YkWbEzjBDGAEXZ`<br>
-Toncoin (TON) - `UQDohNKO4GJj4VGDNwK2GYXtnvWbwgiECYB6V6aijfS2RY28`<br>
-Dogecoin (DOGE) - `DFuMmJb8DstHZQpqaCtQaeW5D6CVZHvqFa`<br>
-Litecoin (LTC) - `LfW2NSBZ3UwG7Sm9MWKLjEdVt45XVZ1je2`<br>
-Solana (SOL) - `9oboHCvKTcwc47eFyhuYpwYcsyyvybv4qsspsbn1q9gA`<br>
-Ripple (XRP) - `rUPys7DwSu9BPSKJNcX9NknjrMHiD6KZmL`<br>
+_Project support using crypto coins:_<br>
+
+Bitcoin (BTC) - `bc1qnmderzmag45pa3a0jyaqah654x0055n6y8madh`<br>
+Bitcoin Cash (BCH) - `qzptqmjr0vrj053wgcxa5yesdlejk973xq9xctmxcg`<br>
+Ethereum (ETH) - `0xE4869C3140134522383E316d329612bC886F85E2`<br>
+Ethereum Classic (ETC) - `0x4A11511a9C69eA1CFa8B1135c9B8A3B27c84eE55`<br>
+Tron (TRX) - `TW8ocDJLPTnVFG4Karb7zctbBfjFaZfuJn`<br>
+Toncoin (TON) - `UQCt3JyjW8EvFidU18qnrnfMnSdTWdqKJkJpvuxW9W0dwTU7`<br>
+Dogecoin (DOGE) - `D7BHKJ4ymU5uZKrju5BbYQpSfdENc5qtr1`<br>
+Litecoin (LTC) - `ltc1q3t9hmgqyze8qlrw56rxepyw8ll44jcl7uc8z4p`<br>
+Solana (SOL) - `5fsRA5NiQKX5GLzatbmYS7UbZ9Q2LMqdCH7pBgtrXDJM`<br>
+Ripple (XRP) - `rnEWArfEDm4yFJeG7xnvDCkW7GKperxf6t`<br>
+Cardano (ADA) - `addr1q8yjcner4yq7kgd0gleq4qf0gae2xemvvpu790nhfk7a3y8gje4zxphcq0kyg3ry5yvgtzy2huhd49l9rdwmh6khmm4se2er3a`<br>
+Zcash (ZEC) - `t1N8QRJg6jFt2m92DyFkYVDEv36ZK3JnQP2`<br>
 Binance Coin (BNB) uses the ETH address.<br>
 Tether (USDT) uses TRX, ETH, BNB, TON or SOL addresses, depending on the type of chain chosen.<br>
 USD Coin (USDC) uses TRX, ETH, BNB or SOL addresses, depending on the type of chain chosen.<br>
 Binance USD (BUSD) uses TRX, ETH, BNB addresses, depending on the type of chain chosen.<br>
-
-**_Project support using crypto exchanges:_**<br>
-Bybit - `146719945`<br>
-Binance - `559536287`<br>
-Bitget - `9867520778`<br>
-OKX - `573214292812853339`<br>
-Payeer - `P1102676564`

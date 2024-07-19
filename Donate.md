@@ -1,6 +1,6 @@
 Donating is an act of generosity. Your support, however modest it might be, is necessary and you can provide it, because you love the [Fuck Fuckadblock](https://github.com/bogachenko/fuckfuckadblock/wiki/About-Fuck-Fuckadblock) project and enjoy it. Your donations help to continue to support and improve this project!
 
-_Project support using crypto coins:_<br>
+**Project support using crypto coins:**
 
 Bitcoin (BTC) - `bc1qnmderzmag45pa3a0jyaqah654x0055n6y8madh`<br>
 Bitcoin Cash (BCH) - `qzptqmjr0vrj053wgcxa5yesdlejk973xq9xctmxcg`<br>
@@ -17,4 +17,6 @@ Zcash (ZEC) - `t1N8QRJg6jFt2m92DyFkYVDEv36ZK3JnQP2`<br>
 Binance Coin (BNB) uses the ETH address.<br>
 Tether (USDT) uses TRX, ETH, BNB, TON or SOL addresses, depending on the type of chain chosen.<br>
 USD Coin (USDC) uses TRX, ETH, BNB or SOL addresses, depending on the type of chain chosen.<br>
-Binance USD (BUSD) uses TRX, ETH, BNB addresses, depending on the type of chain chosen.<br>
+Binance USD (BUSD) uses TRX, ETH, BNB addresses, depending on the type of chain chosen.
+
+Your donation will help us continue our work and reach new heights. Every contribution matters! Thank you for your support!
